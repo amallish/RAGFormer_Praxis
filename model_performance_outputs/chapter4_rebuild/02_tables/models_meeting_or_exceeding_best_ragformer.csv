@@ -1,0 +1,23 @@
+Model,Representation,Ratio,Test PR-AUC,Test F2,Test F1,Weighted F1,Accuracy,ROC-AUC,Precision,Recall,Specificity
+CatBoost,Engineered Features,30:1,0.590,0.592,0.549,0.998,0.997,0.967,0.491,0.623,0.998
+XGBoost,Engineered Features,30:1,0.586,0.586,0.560,0.998,0.998,0.970,0.520,0.606,0.999
+LightGBM,Engineered Features,30:1,0.585,0.582,0.566,0.998,0.998,0.969,0.540,0.594,0.999
+CatBoost,Engineered Features,10:1,0.585,0.587,0.556,0.998,0.998,0.969,0.510,0.610,0.999
+XGBoost,Engineered Features,10:1,0.578,0.578,0.562,0.998,0.998,0.970,0.536,0.590,0.999
+LightGBM,Engineered Features,10:1,0.577,0.573,0.565,0.998,0.998,0.969,0.553,0.578,0.999
+XGBoost,Engineered Features,3:1,0.563,0.566,0.553,0.998,0.998,0.969,0.533,0.575,0.999
+CatBoost,Engineered Features,3:1,0.561,0.583,0.551,0.998,0.997,0.971,0.504,0.607,0.998
+LightGBM,Engineered Features,3:1,0.559,0.571,0.542,0.998,0.997,0.969,0.500,0.592,0.999
+CatBoost,Simple Features,30:1,0.551,0.580,0.522,0.997,0.997,0.960,0.449,0.626,0.998
+CatBoost,Simple Features,10:1,0.546,0.580,0.517,0.997,0.997,0.965,0.438,0.631,0.998
+CatBoost,Simple Features,3:1,0.536,0.574,0.524,0.997,0.997,0.967,0.457,0.614,0.998
+XGBoost,Simple Features,30:1,0.534,0.567,0.502,0.997,0.997,0.965,0.422,0.620,0.998
+RandomForest,Engineered Features,30:1,0.534,0.565,0.536,0.998,0.997,0.962,0.495,0.585,0.998
+LightGBM,Simple Features,30:1,0.534,0.566,0.502,0.997,0.997,0.966,0.422,0.619,0.998
+RandomForest,Unsupervised Entity Embeddings,30:1,0.533,0.573,0.476,0.997,0.996,0.959,0.372,0.662,0.997
+RandomForest,Unsupervised Entity Embeddings,10:1,0.529,0.572,0.486,0.997,0.997,0.960,0.389,0.648,0.997
+XGBoost,Simple Features,10:1,0.527,0.563,0.506,0.997,0.997,0.966,0.433,0.609,0.998
+LightGBM,Simple Features,10:1,0.526,0.560,0.502,0.997,0.997,0.966,0.428,0.607,0.998
+MLP,Unsupervised Entity Embeddings,30:1,0.523,0.568,0.503,0.997,0.997,0.965,0.423,0.621,0.998
+MLP,Unsupervised Entity Embeddings,10:1,0.516,0.569,0.494,0.997,0.997,0.964,0.406,0.632,0.998
+RAGFormer,Unsupervised Entity Embeddings,10:1,0.516,0.531,0.397,0.996,0.995,0.957,0.279,0.686,0.996

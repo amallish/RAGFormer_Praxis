@@ -1,0 +1,267 @@
+{
+  "manifest_type": "source_dataset_registration",
+  "project_name": "RAGFormer_Praxis",
+  "registry_version": "4.2.0",
+  "registry_schema_version": "1.0.0",
+  "registry_spec_fingerprint_sha256": "f39288aa3bde371654a6366cc5e36c0c1a78e6af16d42e6fce4b6a690621e124",
+  "created_at_utc": "2026-07-24T01:42:26.788068+00:00",
+  "row_id_column": "source_click_id",
+  "label_column": "is_attributed",
+  "source_files": {
+    "train": {
+      "split": "train",
+      "path": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/train_full.parquet",
+      "file_name": "train_full.parquet",
+      "file_size_bytes": 549286736,
+      "file_size_human": "523.84 MB",
+      "modified_at_utc": "2026-07-24T00:08:25+00:00",
+      "sha256": "57f439cbc12fa964450c9aa9efde811e85272454f757810a9a69ea64767bf158",
+      "rows": 103694189,
+      "columns": 13,
+      "row_groups": 209,
+      "created_by": "parquet-cpp-arrow version 18.1.0",
+      "hash_runtime_seconds": 10.070353133000026
+    },
+    "validation": {
+      "split": "validation",
+      "path": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/validation_full.parquet",
+      "file_name": "validation_full.parquet",
+      "file_size_bytes": 97271512,
+      "file_size_human": "92.77 MB",
+      "modified_at_utc": "2026-07-24T00:08:25+00:00",
+      "sha256": "534ed232b92a6ffd8639bbe6232dc742994d4e4e452327b3b567d320f9429cee",
+      "rows": 18884196,
+      "columns": 13,
+      "row_groups": 38,
+      "created_by": "parquet-cpp-arrow version 18.1.0",
+      "hash_runtime_seconds": 5.226556149999965
+    },
+    "test": {
+      "split": "test",
+      "path": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/test_full.parquet",
+      "file_name": "test_full.parquet",
+      "file_size_bytes": 278857776,
+      "file_size_human": "265.94 MB",
+      "modified_at_utc": "2026-07-24T00:08:25+00:00",
+      "sha256": "8f2d85f012d6684bc36101100808381909714b22cbeac098c31b28a02abcbada",
+      "rows": 53016937,
+      "columns": 13,
+      "row_groups": 107,
+      "created_by": "parquet-cpp-arrow version 18.1.0",
+      "hash_runtime_seconds": 5.246032011000011
+    }
+  },
+  "schema_validation": {
+    "train": {
+      "same_column_order_as_train": true,
+      "same_dtypes_as_train": true,
+      "valid": true
+    },
+    "validation": {
+      "same_column_order_as_train": true,
+      "same_dtypes_as_train": true,
+      "valid": true
+    },
+    "test": {
+      "same_column_order_as_train": true,
+      "same_dtypes_as_train": true,
+      "valid": true
+    }
+  },
+  "quality_reports": {
+    "train": {
+      "split": "train",
+      "rows_scanned": 103694189,
+      "metadata_rows": 103694189,
+      "row_count_matches_metadata": true,
+      "null_counts": {
+        "ip": 0,
+        "app": 0,
+        "device": 0,
+        "os": 0,
+        "channel": 0,
+        "click_time": 0,
+        "is_attributed": 0,
+        "day": 0,
+        "hour": 0,
+        "minute": 0,
+        "day_of_week": 0,
+        "hour_sin": 0,
+        "hour_cos": 0
+      },
+      "label_counts": {
+        "0": 103423933,
+        "1": 270256
+      },
+      "source_row_id_present": false,
+      "source_row_id_null_count": 0,
+      "source_row_id_unique_count": 0,
+      "source_row_id_duplicate_count": 0,
+      "exact_duplicate_row_count": 2031216,
+      "runtime_seconds": 775.231498902
+    },
+    "validation": {
+      "split": "validation",
+      "rows_scanned": 18884196,
+      "metadata_rows": 18884196,
+      "row_count_matches_metadata": true,
+      "null_counts": {
+        "ip": 0,
+        "app": 0,
+        "device": 0,
+        "os": 0,
+        "channel": 0,
+        "click_time": 0,
+        "is_attributed": 0,
+        "day": 0,
+        "hour": 0,
+        "minute": 0,
+        "day_of_week": 0,
+        "hour_sin": 0,
+        "hour_cos": 0
+      },
+      "label_counts": {
+        "0": 18848967,
+        "1": 35229
+      },
+      "source_row_id_present": false,
+      "source_row_id_null_count": 0,
+      "source_row_id_unique_count": 0,
+      "source_row_id_duplicate_count": 0,
+      "exact_duplicate_row_count": 347107,
+      "runtime_seconds": 314.54601621100005
+    },
+    "test": {
+      "split": "test",
+      "rows_scanned": 53016937,
+      "metadata_rows": 53016937,
+      "row_count_matches_metadata": true,
+      "null_counts": {
+        "ip": 0,
+        "app": 0,
+        "device": 0,
+        "os": 0,
+        "channel": 0,
+        "click_time": 0,
+        "is_attributed": 0,
+        "day": 0,
+        "hour": 0,
+        "minute": 0,
+        "day_of_week": 0,
+        "hour_sin": 0,
+        "hour_cos": 0
+      },
+      "label_counts": {
+        "0": 52882970,
+        "1": 133967
+      },
+      "source_row_id_present": false,
+      "source_row_id_null_count": 0,
+      "source_row_id_unique_count": 0,
+      "source_row_id_duplicate_count": 0,
+      "exact_duplicate_row_count": 1037043,
+      "runtime_seconds": 1103.7215597289999
+    }
+  },
+  "label_domain_validation": {
+    "train": {
+      "observed_values": [
+        "0",
+        "1"
+      ],
+      "subset_of_expected_binary_domain": true,
+      "contains_both_classes": true
+    },
+    "validation": {
+      "observed_values": [
+        "0",
+        "1"
+      ],
+      "subset_of_expected_binary_domain": true,
+      "contains_both_classes": true
+    },
+    "test": {
+      "observed_values": [
+        "0",
+        "1"
+      ],
+      "subset_of_expected_binary_domain": true,
+      "contains_both_classes": true
+    }
+  },
+  "split_overlap": {
+    "method": "temporal_boundary_validation",
+    "row_id_column": "source_click_id",
+    "pairs": {
+      "train__validation": {
+        "train_maximum": "2017-11-08T13:25:57",
+        "validation_minimum": "2017-11-08T13:25:58",
+        "strictly_separated": true,
+        "valid": true
+      },
+      "validation__test": {
+        "validation_maximum": "2017-11-08T23:59:59",
+        "test_minimum": "2017-11-09T00:00:00",
+        "strictly_separated": true,
+        "valid": true
+      },
+      "train__test": {
+        "train_maximum": "2017-11-08T13:25:57",
+        "test_minimum": "2017-11-09T00:00:00",
+        "strictly_separated": true,
+        "valid": true
+      }
+    },
+    "valid": true,
+    "note": "'source_click_id' is not present in all Source Dataset splits. Composite-key overlap was intentionally not used because repeated click attributes can occur naturally and do not establish row reuse.",
+    "temporal_ranges": {
+      "train": {
+        "rows_scanned": 103694189,
+        "minimum": "2017-11-07T00:00:00",
+        "maximum": "2017-11-08T13:25:57"
+      },
+      "validation": {
+        "rows_scanned": 18884196,
+        "minimum": "2017-11-08T13:25:58",
+        "maximum": "2017-11-08T23:59:59"
+      },
+      "test": {
+        "rows_scanned": 53016937,
+        "minimum": "2017-11-09T00:00:00",
+        "maximum": "2017-11-09T16:00:00"
+      }
+    }
+  },
+  "certification": {
+    "project_name": "RAGFormer_Praxis",
+    "registry_version": "4.2.0",
+    "registry_schema_version": "1.0.0",
+    "executed_at_utc": "2026-07-24T01:41:33.496302+00:00",
+    "status": "FAIL",
+    "critical_failure_count": 3,
+    "warning_count": 3,
+    "critical_failures": [
+      "train: missing required columns ['source_click_id']",
+      "validation: missing required columns ['source_click_id']",
+      "test: missing required columns ['source_click_id']"
+    ],
+    "warnings": [
+      "train: exact duplicate rows detected",
+      "validation: exact duplicate rows detected",
+      "test: exact duplicate rows detected"
+    ],
+    "split_overlap_valid": true,
+    "source_files": {
+      "train": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/train_full.parquet",
+      "validation": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/validation_full.parquet",
+      "test": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/test_full.parquet"
+    }
+  },
+  "software": {
+    "python": "3.12.13",
+    "pandas": "2.2.2",
+    "numpy": "2.0.2",
+    "pyarrow": "18.1.0",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.35"
+  }
+}

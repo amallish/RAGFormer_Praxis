@@ -1,0 +1,7 @@
+ratio,mode,path,exists,row_count
+3to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/3to1/debug/click_node_index/click_node_index.parquet,True,100000
+3to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/3to1/final_evaluation/click_node_index/click_node_index.parquet,True,1081024
+10to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/10to1/debug/click_node_index/click_node_index.parquet,True,275000
+10to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/10to1/final_evaluation/click_node_index/click_node_index.parquet,True,2972816
+30to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/30to1/debug/click_node_index/click_node_index.parquet,True,775000
+30to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/30to1/final_evaluation/click_node_index/click_node_index.parquet,True,8377936

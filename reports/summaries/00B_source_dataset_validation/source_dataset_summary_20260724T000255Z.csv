@@ -1,0 +1,4 @@
+split,path,rows,columns,file_size_human,sha256,schema_matches_train,row_count_matches_metadata,source_row_id_present,source_row_id_null_count,source_row_id_duplicate_count,exact_duplicate_row_count,label_values,runtime_seconds
+train,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/train_full.parquet,103694189,13,523.84 MB,57f439cbc12fa964450c9aa9efde811e85272454f757810a9a69ea64767bf158,True,True,False,0,0,2031216,"['0', '1']",775.231498902
+validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/validation_full.parquet,18884196,13,92.77 MB,534ed232b92a6ffd8639bbe6232dc742994d4e4e452327b3b567d320f9429cee,True,True,False,0,0,347107,"['0', '1']",314.54601621100005
+test,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/test_full.parquet,53016937,13,265.94 MB,8f2d85f012d6684bc36101100808381909714b22cbeac098c31b28a02abcbada,True,True,False,0,0,1037043,"['0', '1']",1103.7215597289999

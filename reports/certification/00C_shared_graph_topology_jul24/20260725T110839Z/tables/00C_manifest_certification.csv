@@ -1,0 +1,9 @@
+population,manifest_path,population_label_match,population_type_match,click_count_match,click_node_index_match,relation_count_match,relation_path_set_match,source_click_id_contract,source_row_ordinal_excluded,resampling_not_performed,pass
+3to1/debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/3to1/debug/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True
+3to1/final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/3to1/final_evaluation/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True
+10to1/debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/10to1/debug/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True
+10to1/final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/10to1/final_evaluation/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True
+30to1/debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/30to1/debug/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True
+30to1/final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/30to1/final_evaluation/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True
+validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/evaluation/validation/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True
+test,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/evaluation/test/manifests/population_manifest.json,True,True,True,True,True,True,True,True,True,True

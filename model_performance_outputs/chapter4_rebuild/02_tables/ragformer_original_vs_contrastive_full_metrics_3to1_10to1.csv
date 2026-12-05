@@ -1,0 +1,5 @@
+Ratio,RAGFormer Variant,PR-AUC,F2,Precision,Recall,F1,Specificity,Accuracy,ROC-AUC
+3:1,Original,0.449,0.475,0.229,0.649,0.339,0.994,0.994,0.957
+3:1,Contrastive,0.449,0.475,0.229,0.649,0.339,0.994,0.994,0.957
+10:1,Original,0.516,0.531,0.279,0.686,0.397,0.996,0.995,0.957
+10:1,Contrastive,0.516,0.531,0.279,0.686,0.397,0.996,0.995,0.957

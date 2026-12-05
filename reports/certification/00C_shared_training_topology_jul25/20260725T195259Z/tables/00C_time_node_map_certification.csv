@@ -1,0 +1,4 @@
+time_type,columns,row_count,bucket_start_absent,raw_time_value_absent,complete_expected_value_set,pass
+hour,"[""local_node_id"", ""hour"", ""is_unknown""]",25,True,True,True,True
+minute_15_bucket,"[""local_node_id"", ""minute_15_bucket"", ""is_unknown""]",5,True,True,True,True
+minute_5_bucket,"[""local_node_id"", ""minute_5_bucket"", ""is_unknown""]",13,True,True,True,True

@@ -1,0 +1,7 @@
+ratio,mode,path,row_count,distinct_source_click_ids,source_split_values,positive_count,negative_count,unique_ids
+3to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/debug/3to1_debug_membership.parquet,100000,100000,NOT_PRESENT,,,True
+3to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/final_evaluation/3to1_final_evaluation_membership.parquet,1081024,1081024,NOT_PRESENT,,,True
+10to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/debug/10to1_debug_membership.parquet,275000,275000,NOT_PRESENT,,,True
+10to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/final_evaluation/10to1_final_evaluation_membership.parquet,2972816,2972816,NOT_PRESENT,,,True
+30to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/debug/30to1_debug_membership.parquet,775000,775000,NOT_PRESENT,,,True
+30to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/final_evaluation/30to1_final_evaluation_membership.parquet,8377936,8377936,NOT_PRESENT,,,True

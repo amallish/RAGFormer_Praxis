@@ -1,0 +1,33 @@
+{
+  "authoritative_key": "source_click_id",
+  "contract_name": "RAGFormer Praxis Membership List Contract",
+  "created_once_in_stage": "00B_entity_aware_sampling",
+  "immutable_after_certification": true,
+  "membership_files_are_feature_datasets": false,
+  "membership_files_are_graph_datasets": false,
+  "project_name": "RAGFormer Praxis",
+  "required_consumers": [
+    "01_simple_features",
+    "02_unsupervised_entity_embeddings",
+    "03_engineered_features",
+    "prepared_model_inputs",
+    "00C_shared_graph_topology",
+    "ML",
+    "MLP",
+    "HGAT",
+    "RAGFormer",
+    "RAGFormer_Contrastive",
+    "predictions",
+    "explainability"
+  ],
+  "required_memberships": [
+    "3to1/debug",
+    "3to1/final_evaluation",
+    "10to1/debug",
+    "10to1/final_evaluation",
+    "30to1/debug",
+    "30to1/final_evaluation"
+  ],
+  "resampling_permitted_downstream": false,
+  "traceability_key_prohibited": "source_row_ordinal"
+}

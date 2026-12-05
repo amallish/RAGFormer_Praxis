@@ -1,0 +1,4 @@
+split,source_rows,registered_rows,archived_rows,source_column_count,registered_column_count,archived_column_count,temporal_missing,identifier_missing,minute_15_bucket_present,minute_5_bucket_present,row_counts_match,pass
+train,103694189,103694189,103694189,13,18,16,[],[],True,True,True,True
+validation,18884196,18884196,18884196,13,18,16,[],[],True,True,True,True
+test,53016937,53016937,53016937,13,18,16,[],[],True,True,True,True

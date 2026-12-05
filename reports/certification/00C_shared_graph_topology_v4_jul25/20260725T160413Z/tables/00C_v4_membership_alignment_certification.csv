@@ -1,0 +1,7 @@
+ratio,execution_mode,membership_rows,topology_rows,missing_from_topology,topology_extras,pass
+3to1,debug,100000,100000,0,0,True
+3to1,final_evaluation,1081024,1081024,0,0,True
+10to1,debug,275000,275000,0,0,True
+10to1,final_evaluation,2972816,2972816,0,0,True
+30to1,debug,775000,775000,0,0,True
+30to1,final_evaluation,8377936,8377936,0,0,True

@@ -1,0 +1,12 @@
+artifact,path,exists
+00B_entity_aware_sampling,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling,True
+memberships,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships,True
+00B_POPULATION_CONTRACT.json,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/manifests/00B_POPULATION_CONTRACT.json,True
+00B_entity_aware_sampling_manifest.json,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/manifests/00B_entity_aware_sampling_manifest.json,True
+00B_FINAL_CERTIFICATION.json,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/manifests/00B_FINAL_CERTIFICATION.json,True
+00B_ENTITY_AWARE_SAMPLING_COMPLETE.json,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/manifests/00B_ENTITY_AWARE_SAMPLING_COMPLETE.json,True
+00B_membership_checksum_index.csv,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/checksums/00B_membership_checksum_index.csv,True
+train_membership.parquet,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/shared/train_membership.parquet,True
+train_membership.parquet,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/shared/train_membership.parquet,True
+train_membership.parquet,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/shared/train_membership.parquet,True
+debug_validation_membership.parquet,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/debug_validation/shared/debug_validation_membership.parquet,True

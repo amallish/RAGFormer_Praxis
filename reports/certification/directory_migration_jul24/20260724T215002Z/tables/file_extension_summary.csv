@@ -1,0 +1,6 @@
+suffix,file_count,total_bytes,total_size
+.parquet,7,2651619675,2.47 GB
+.csv,25,869854,849.47 KB
+.py,65,687333,671.22 KB
+.json,33,492442,480.90 KB
+.jsonl,6,66341,64.79 KB

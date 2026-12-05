@@ -1,0 +1,37 @@
+{
+  "approved_temporal_information": [
+    "hour",
+    "minute",
+    "minute_15_bucket",
+    "minute_5_bucket",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "authoritative_source_column": "click_time",
+  "authoritative_stage": "00A_source_registration",
+  "comparison_principle": "All model families receive the same temporal information; only the representation mechanism differs.",
+  "contract_name": "RAGFormer Praxis Fair-Comparison Temporal Contract",
+  "downstream_derivation_allowed": false,
+  "not_approved_as_model_features": [
+    "day",
+    "day_of_week"
+  ],
+  "project_name": "RAGFormer Praxis",
+  "required_consumers": {
+    "HGAT": "must derive graph time-node attachment from certified 00A values",
+    "ML": "may use certified temporal values as numeric or categorical inputs",
+    "MLP": "may use certified temporal values as numeric or embedded inputs",
+    "RAGFormer": "must derive graph time-node attachment from certified 00A values",
+    "RAGFormer_Contrastive": "must use the same certified time-node information and topology",
+    "engineered_features": "reuse the certified temporal columns unchanged",
+    "simple_features": [
+      "hour",
+      "minute",
+      "minute_15_bucket",
+      "minute_5_bucket",
+      "hour_sin",
+      "hour_cos"
+    ],
+    "unsupervised_entity_embeddings": "attach or expose the same certified temporal information without independently recalculating it"
+  }
+}

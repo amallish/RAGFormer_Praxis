@@ -1,0 +1,67 @@
+{
+  "00A_v2_independently_certified": true,
+  "archived_pre_temporal_00A": "/content/drive/MyDrive/RAGFormer_Praxis/archive/previous_versions/00A_source_registration_pre_temporal_20260725T115226Z",
+  "certification_name": "RAGFormer Praxis 00A v2 Independent Temporal Certification",
+  "checks": {
+    "00B_membership_compatibility_pass": true,
+    "build_certification_pass": true,
+    "checksum_pass": true,
+    "completion_marker_pass": true,
+    "cross_split_overlap_pass": true,
+    "fair_comparison_contract_written": true,
+    "identifier_continuity_pass": true,
+    "identifier_invariance_pass": true,
+    "manifest_pass": true,
+    "no_downstream_artifacts_modified": true,
+    "no_resampling": true,
+    "read_only_certification": true,
+    "required_artifacts_pass": true,
+    "schema_pass": true,
+    "source_value_preservation_pass": true,
+    "storage_boundary_pass": true,
+    "temporal_contract_pass": true,
+    "temporal_correctness_pass": true
+  },
+  "fair_comparison_temporal_contract": {
+    "approved_temporal_information": [
+      "hour",
+      "minute",
+      "minute_15_bucket",
+      "minute_5_bucket",
+      "hour_sin",
+      "hour_cos"
+    ],
+    "authoritative_source_column": "click_time",
+    "authoritative_stage": "00A_source_registration",
+    "comparison_principle": "All model families receive the same temporal information; only the representation mechanism differs.",
+    "contract_name": "RAGFormer Praxis Fair-Comparison Temporal Contract",
+    "downstream_derivation_allowed": false,
+    "not_approved_as_model_features": [
+      "day",
+      "day_of_week"
+    ],
+    "project_name": "RAGFormer Praxis",
+    "required_consumers": {
+      "HGAT": "must derive graph time-node attachment from certified 00A values",
+      "ML": "may use certified temporal values as numeric or categorical inputs",
+      "MLP": "may use certified temporal values as numeric or embedded inputs",
+      "RAGFormer": "must derive graph time-node attachment from certified 00A values",
+      "RAGFormer_Contrastive": "must use the same certified time-node information and topology",
+      "engineered_features": "reuse the certified temporal columns unchanged",
+      "simple_features": [
+        "hour",
+        "minute",
+        "minute_15_bucket",
+        "minute_5_bucket",
+        "hour_sin",
+        "hour_cos"
+      ],
+      "unsupervised_entity_embeddings": "attach or expose the same certified temporal information without independently recalculating it"
+    }
+  },
+  "generated_utc": "2026-07-25T12:33:23.336050+00:00",
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "registered_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration",
+  "run_id": "20260725T121815Z"
+}

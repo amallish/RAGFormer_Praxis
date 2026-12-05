@@ -1,0 +1,7 @@
+training_ratio,execution_mode,membership_rows,distinct_membership_ids,missing_from_amended_train,resampling_performed,pass
+3to1,debug,100000,100000,0,False,True
+3to1,final_evaluation,1081024,1081024,0,False,True
+10to1,debug,275000,275000,0,False,True
+10to1,final_evaluation,2972816,2972816,0,False,True
+30to1,debug,775000,775000,0,False,True
+30to1,final_evaluation,8377936,8377936,0,False,True

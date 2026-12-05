@@ -1,0 +1,7 @@
+training_ratio,execution_mode,expected_negatives,actual_negatives,failed_hours
+10to1,debug,250000,250000,0
+10to1,final_evaluation,2702560,2702560,0
+30to1,debug,750000,750000,0
+30to1,final_evaluation,8107680,8107680,0
+3to1,debug,75000,75000,0
+3to1,final_evaluation,810768,810768,0

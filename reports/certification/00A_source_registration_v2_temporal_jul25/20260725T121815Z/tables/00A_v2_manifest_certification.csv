@@ -1,0 +1,4 @@
+split,source_path_match,registered_path_match,row_count_match,start_match,end_match,pass
+train,True,True,True,True,True,True
+validation,True,True,True,True,True,True
+test,True,True,True,True,True,True

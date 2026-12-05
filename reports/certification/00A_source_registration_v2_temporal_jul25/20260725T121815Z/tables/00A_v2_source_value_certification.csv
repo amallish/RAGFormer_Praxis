@@ -1,0 +1,4 @@
+split,sample_size,compared_column_count,values_equal,pass
+train,20000,9,True,True
+validation,20000,9,True,True
+test,20000,9,True,True

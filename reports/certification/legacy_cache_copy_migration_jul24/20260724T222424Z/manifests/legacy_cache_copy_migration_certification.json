@@ -1,0 +1,15 @@
+{
+  "approved_selection_only": true,
+  "certification_name": "RAGFormer Praxis Legacy Cache Copy-and-Verify Migration Jul 24",
+  "copy_failure_count": 0,
+  "destination_collision_pass": true,
+  "legacy_source_preservation_pass": true,
+  "migration_certified": true,
+  "no_delete": true,
+  "no_move": true,
+  "no_registry_modification": true,
+  "post_copy_verification_pass": true,
+  "prepared_inputs_excluded": true,
+  "run_id": "20260724T222424Z",
+  "source_reconciliation_certified": true
+}

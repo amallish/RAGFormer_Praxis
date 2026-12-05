@@ -1,0 +1,23 @@
+{
+  "00B_final_certified": true,
+  "all_final_positives_retained": true,
+  "certification_name": "RAGFormer Praxis 00B Entity-Aware Sampling Final Certification",
+  "debug_population_certified": true,
+  "downstream_membership_contract_written": true,
+  "evaluation_stage_contract_written": true,
+  "exact_training_ratios_certified": true,
+  "generated_utc": "2026-07-24T23:46:09.668226+00:00",
+  "hourly_entity_aware_population_certified": true,
+  "manifest_certified": true,
+  "membership_checksums_certified": true,
+  "memberships_modified": false,
+  "model_evaluation_performed": false,
+  "project_name": "RAGFormer Praxis",
+  "ratio_nesting_certified": true,
+  "resampling_performed": false,
+  "run_id": "20260724T234206Z",
+  "safe_for_shared_graph_and_tracks": true,
+  "source_click_id_membership_key_certified": true,
+  "source_row_ordinal_excluded": true,
+  "storage_contract_certified": true
+}

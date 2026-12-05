@@ -1,0 +1,12 @@
+{
+  "approved_file_count": 0,
+  "completed_utc": "2026-07-24T22:24:32.291225+00:00",
+  "copied_and_verified_count": 0,
+  "destination_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/cache/legacy_root_cache",
+  "legacy_source_deleted": false,
+  "marker_name": "RAGFormer Praxis Legacy Cache Copy Migration Complete",
+  "prepared_inputs_migrated": false,
+  "run_id": "20260724T222424Z",
+  "skipped_existing_identical_count": 0,
+  "source_root": "/content/drive/MyDrive/RAGFormer_Praxis/cache"
+}

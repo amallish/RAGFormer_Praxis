@@ -1,0 +1,4 @@
+split,rows_seen,expected_rows,hour_failures,minute_failures,minute_15_failures,minute_5_failures,hour_sin_failures,hour_cos_failures,null_failures,range_failures,pass
+train,103694189,103694189,0,0,0,0,0,0,0,0,True
+validation,18884196,18884196,0,0,0,0,0,0,0,0,True
+test,53016937,53016937,0,0,0,0,0,0,0,0,True

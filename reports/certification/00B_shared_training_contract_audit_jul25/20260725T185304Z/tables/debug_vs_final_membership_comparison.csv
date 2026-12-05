@@ -1,0 +1,4 @@
+ratio,debug_rows,final_rows,missing_from_debug,extra_in_debug,exact_source_click_id_set_match
+3to1,100000,1081024,981024,0,False
+10to1,275000,2972816,2697816,0,False
+30to1,775000,8377936,7602936,0,False

@@ -1,0 +1,7 @@
+population_type,name,path,row_count,columns,pass
+training,3to1,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/3to1/shared/click_node_index/click_node_index.parquet,1081024,"[""click_node_id"", ""source_click_id""]",True
+training,10to1,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/10to1/shared/click_node_index/click_node_index.parquet,2972816,"[""click_node_id"", ""source_click_id""]",True
+training,30to1,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/training_profiles/30to1/shared/click_node_index/click_node_index.parquet,8377936,"[""click_node_id"", ""source_click_id""]",True
+evaluation,debug_validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/evaluation/debug_validation/shared/click_node_index/click_node_index.parquet,100000,"[""click_node_id"", ""source_click_id""]",True
+evaluation,validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/evaluation/validation/full/click_node_index/click_node_index.parquet,18884196,"[""click_node_id"", ""source_click_id""]",True
+evaluation,test,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/evaluation/test/full/click_node_index/click_node_index.parquet,53016937,"[""click_node_id"", ""source_click_id""]",True

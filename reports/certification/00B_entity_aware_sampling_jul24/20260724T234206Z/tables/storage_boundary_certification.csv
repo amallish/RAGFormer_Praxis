@@ -1,0 +1,8 @@
+artifact,path,inside_membership_root,inside_dataset_root,inside_approved_cache,inside_legacy_root_cache,pass
+membership_3to1_debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/debug/3to1_debug_membership.parquet,True,True,False,False,True
+membership_3to1_final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/final_evaluation/3to1_final_evaluation_membership.parquet,True,True,False,False,True
+membership_10to1_debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/debug/10to1_debug_membership.parquet,True,True,False,False,True
+membership_10to1_final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/final_evaluation/10to1_final_evaluation_membership.parquet,True,True,False,False,True
+membership_30to1_debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/debug/30to1_debug_membership.parquet,True,True,False,False,True
+membership_30to1_final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/final_evaluation/30to1_final_evaluation_membership.parquet,True,True,False,False,True
+persistent_sampling_cache,/content/drive/MyDrive/RAGFormer_Praxis/data/cache/entity_aware_sampling,False,False,True,False,True

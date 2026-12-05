@@ -1,0 +1,13 @@
+{
+  "approved_data_cache_exists": true,
+  "certification_name": "RAGFormer Praxis Legacy Cache and Prepared Inputs Reconciliation Jul 24",
+  "checksum_failures": 0,
+  "critical_queue_generated": true,
+  "inventory_completed": true,
+  "non_destructive_mode": true,
+  "project_root_exists": true,
+  "reconciliation_audit_certified": true,
+  "reconciliation_plan_generated": true,
+  "reference_plan_generated": true,
+  "run_id": "20260724T222021Z"
+}

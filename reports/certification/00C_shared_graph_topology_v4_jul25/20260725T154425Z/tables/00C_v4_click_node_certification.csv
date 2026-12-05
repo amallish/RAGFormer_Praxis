@@ -1,0 +1,9 @@
+population_type,name,execution_mode,row_count,pass
+training,3to1,debug,100000,True
+training,3to1,final_evaluation,1081024,True
+training,10to1,debug,275000,True
+training,10to1,final_evaluation,2972816,True
+training,30to1,debug,775000,True
+training,30to1,final_evaluation,8377936,True
+evaluation,validation,,18884196,True
+evaluation,test,,53016937,True

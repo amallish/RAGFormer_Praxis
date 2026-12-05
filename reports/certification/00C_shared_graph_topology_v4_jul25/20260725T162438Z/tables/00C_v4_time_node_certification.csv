@@ -1,0 +1,4 @@
+time_type,path,columns,bucket_start_present,row_count,complete_expected_value_set,pass
+hour,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/time_node_maps/hour_node_map.parquet,"[""local_node_id"", ""hour"", ""is_unknown""]",False,25,True,True
+minute_15_bucket,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/time_node_maps/minute_15_bucket_node_map.parquet,"[""local_node_id"", ""minute_15_bucket"", ""is_unknown""]",False,5,True,True
+minute_5_bucket,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/time_node_maps/minute_5_bucket_node_map.parquet,"[""local_node_id"", ""minute_5_bucket"", ""is_unknown""]",False,13,True,True

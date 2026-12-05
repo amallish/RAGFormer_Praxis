@@ -1,0 +1,107 @@
+{
+  "00C_independently_certified": true,
+  "certification_name": "RAGFormer Praxis 00C Independent Shared Graph Topology Certification",
+  "checks": {
+    "build_certification_pass": true,
+    "checksum_pass": true,
+    "click_nodes_pass": true,
+    "completion_marker_pass": true,
+    "cross_track_reuse_pass": true,
+    "entity_node_maps_pass": true,
+    "evaluation_alignment_pass": true,
+    "forward_relations_pass": true,
+    "identifier_contract_pass": true,
+    "manifest_pass": true,
+    "membership_alignment_pass": true,
+    "no_model_evaluation": true,
+    "no_resampling": true,
+    "read_only_certification": true,
+    "required_artifacts_pass": true,
+    "reverse_relations_pass": true,
+    "storage_boundary_pass": true,
+    "time_node_maps_pass": true,
+    "topology_ownership_pass": true,
+    "unknown_nodes_pass": true
+  },
+  "cross_track_reuse_contract": {
+    "click_node_populations_may_differ_per_track": false,
+    "contract_name": "RAGFormer Praxis Cross-Track Topology Reuse Contract",
+    "cross_track_topology_reuse_certified": true,
+    "entity_node_maps_may_differ_per_track": false,
+    "permitted_track_differences": [
+      "node_features",
+      "embedding_features",
+      "engineered_features",
+      "model_inputs"
+    ],
+    "project_name": "RAGFormer Praxis",
+    "relation_edges_may_differ_per_track": false,
+    "required_click_linkage_key": "source_click_id",
+    "sampling_may_be_repeated_per_track": false,
+    "shared_evaluation_populations": [
+      "validation",
+      "test"
+    ],
+    "shared_representation_tracks": [
+      "simple_features",
+      "unsupervised_entity_embeddings",
+      "engineered_features"
+    ],
+    "shared_training_populations": [
+      "3to1/debug",
+      "3to1/final_evaluation",
+      "10to1/debug",
+      "10to1/final_evaluation",
+      "30to1/debug",
+      "30to1/final_evaluation"
+    ],
+    "time_node_maps_may_differ_per_track": false,
+    "topology_may_be_rebuilt_per_track": false,
+    "topology_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology"
+  },
+  "generated_utc": "2026-07-25T11:36:43.234659+00:00",
+  "persistent_cache_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/cache/shared_graph_topology",
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "run_id": "20260725T110839Z",
+  "shared_topology_contract": {
+    "click_node_key": "source_click_id",
+    "contract_name": "RAGFormer Praxis 00C Shared Graph Topology Contract",
+    "debug_evaluation_policy": {
+      "test": "not evaluated",
+      "validation": "sampled validation prepared downstream"
+    },
+    "entity_node_maps_owned_by": "registered train",
+    "evaluation_populations": {
+      "test": "full registered test",
+      "validation": "full registered validation"
+    },
+    "final_evaluation_policy": {
+      "test": "full test topology",
+      "validation": "full validation topology"
+    },
+    "graph_specific_sampling_allowed": false,
+    "model_evaluation_performed_in_00C": false,
+    "model_families": [
+      "HGAT",
+      "RAGFormer",
+      "RAGFormer_Contrastive"
+    ],
+    "project_name": "RAGFormer Praxis",
+    "representation_specific_topology_allowed": false,
+    "representation_tracks": [
+      "simple_features",
+      "unsupervised_entity_embeddings",
+      "engineered_features"
+    ],
+    "time_node_maps_cover": [
+      "registered train",
+      "registered validation",
+      "registered test"
+    ],
+    "traceability_identifier_excluded": "source_row_ordinal",
+    "training_populations_owned_by": "certified 00B membership lists",
+    "unknown_local_node_id": 0
+  },
+  "topology_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology"
+}

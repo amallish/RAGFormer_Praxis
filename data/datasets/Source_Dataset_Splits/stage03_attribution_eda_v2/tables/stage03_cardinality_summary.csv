@@ -1,0 +1,16 @@
+split,feature,unique_values
+train,ip,187454
+train,app,655
+train,channel,193
+train,device,2763
+train,os,628
+val,ip,104060
+val,app,382
+val,channel,172
+val,device,1378
+val,os,348
+test,ip,110963
+test,app,486
+test,channel,187
+test,device,2359
+test,os,479

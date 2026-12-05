@@ -1,0 +1,9 @@
+contract_check,pass
+one_hour_stratification,True
+entity_aware_ranking,True
+negative_only_downsampling,True
+nested_ratios,True
+source_row_ordinal_not_used,True
+universal_filter_key_source_click_id,True
+no_representation_sampling,True
+no_graph_sampling,True

@@ -1,0 +1,5 @@
+artifact,path,inside_registered_root,inside_dataset_root,inside_approved_cache,inside_legacy_root_cache,pass
+registered_train,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/train/train_registered.parquet,True,True,False,False,True
+registered_validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/validation/validation_registered.parquet,True,True,False,False,True
+registered_test,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/test/test_registered.parquet,True,True,False,False,True
+archived_pre_temporal_00A,/content/drive/MyDrive/RAGFormer_Praxis/archive/previous_versions/00A_source_registration_pre_temporal_20260725T115226Z,False,False,False,False,True

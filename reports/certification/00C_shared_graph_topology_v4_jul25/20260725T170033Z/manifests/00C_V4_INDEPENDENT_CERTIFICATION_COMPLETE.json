@@ -1,0 +1,7 @@
+{
+  "00C_v4_final_independently_certified": true,
+  "completed_utc": "2026-07-25T17:25:53.977787+00:00",
+  "run_id": "20260725T170033Z",
+  "stage": "00C_shared_graph_topology_v4",
+  "topology_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology"
+}

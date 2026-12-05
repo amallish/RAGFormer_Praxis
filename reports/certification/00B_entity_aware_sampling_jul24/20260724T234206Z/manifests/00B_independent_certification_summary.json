@@ -1,0 +1,85 @@
+{
+  "00B_independently_certified": true,
+  "certification_name": "RAGFormer Praxis 00B Independent Entity-Aware Sampling Certification",
+  "checks": {
+    "build_certification_pass": true,
+    "checksum_pass": true,
+    "completion_marker_pass": true,
+    "debug_positive_population_pass": true,
+    "final_positive_retention_pass": true,
+    "hourly_quota_pass": true,
+    "integrity_pass": true,
+    "manifest_consistency_pass": true,
+    "minimal_schema_pass": true,
+    "no_model_evaluation_performed": true,
+    "no_resampling": true,
+    "ratio_nesting_pass": true,
+    "read_only_certification": true,
+    "required_paths_pass": true,
+    "sampling_contract_pass": true,
+    "storage_boundary_pass": true
+  },
+  "downstream_membership_contract": {
+    "authoritative_key": "source_click_id",
+    "contract_name": "RAGFormer Praxis Membership List Contract",
+    "created_once_in_stage": "00B_entity_aware_sampling",
+    "immutable_after_certification": true,
+    "membership_files_are_feature_datasets": false,
+    "membership_files_are_graph_datasets": false,
+    "project_name": "RAGFormer Praxis",
+    "required_consumers": [
+      "01_simple_features",
+      "02_unsupervised_entity_embeddings",
+      "03_engineered_features",
+      "prepared_model_inputs",
+      "00C_shared_graph_topology",
+      "ML",
+      "MLP",
+      "HGAT",
+      "RAGFormer",
+      "RAGFormer_Contrastive",
+      "predictions",
+      "explainability"
+    ],
+    "required_memberships": [
+      "3to1/debug",
+      "3to1/final_evaluation",
+      "10to1/debug",
+      "10to1/final_evaluation",
+      "30to1/debug",
+      "30to1/final_evaluation"
+    ],
+    "resampling_permitted_downstream": false,
+    "traceability_key_prohibited": "source_row_ordinal"
+  },
+  "evaluation_stage_contract": {
+    "00B_responsibility": "Define frozen training memberships only; perform no model evaluation.",
+    "contract_name": "RAGFormer Praxis Evaluation-Stage Contract",
+    "debug": {
+      "dissertation_reporting_permitted": false,
+      "evaluation_in_00B_performed": false,
+      "full_validation_permitted": false,
+      "test_evaluation_permitted": false,
+      "test_population": "not used",
+      "training_population": "debug membership for the selected training ratio",
+      "validation_population": "sampled validation"
+    },
+    "final_evaluation": {
+      "dissertation_reporting_permitted": true,
+      "evaluation_in_00B_performed": false,
+      "full_test_required": true,
+      "full_validation_required": true,
+      "test_population": "full test",
+      "training_population": "final_evaluation membership for the selected training ratio",
+      "validation_population": "full validation"
+    },
+    "membership_scope": "Membership execution_mode describes the training population only.",
+    "project_name": "RAGFormer Praxis"
+  },
+  "generated_utc": "2026-07-24T23:46:09.639743+00:00",
+  "membership_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships",
+  "persistent_cache_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/cache/entity_aware_sampling",
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "run_id": "20260724T234206Z"
+}

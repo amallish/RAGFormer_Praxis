@@ -1,0 +1,10 @@
+representation,ratio,found
+simple_features,3to1,1
+simple_features,10to1,1
+simple_features,30to1,1
+engineered_features,3to1,1
+engineered_features,10to1,1
+engineered_features,30to1,1
+unsupervised_entity_embeddings,3to1,1
+unsupervised_entity_embeddings,10to1,1
+unsupervised_entity_embeddings,30to1,1

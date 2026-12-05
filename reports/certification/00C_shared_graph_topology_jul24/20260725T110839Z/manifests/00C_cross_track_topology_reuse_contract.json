@@ -1,0 +1,36 @@
+{
+  "click_node_populations_may_differ_per_track": false,
+  "contract_name": "RAGFormer Praxis Cross-Track Topology Reuse Contract",
+  "cross_track_topology_reuse_certified": true,
+  "entity_node_maps_may_differ_per_track": false,
+  "permitted_track_differences": [
+    "node_features",
+    "embedding_features",
+    "engineered_features",
+    "model_inputs"
+  ],
+  "project_name": "RAGFormer Praxis",
+  "relation_edges_may_differ_per_track": false,
+  "required_click_linkage_key": "source_click_id",
+  "sampling_may_be_repeated_per_track": false,
+  "shared_evaluation_populations": [
+    "validation",
+    "test"
+  ],
+  "shared_representation_tracks": [
+    "simple_features",
+    "unsupervised_entity_embeddings",
+    "engineered_features"
+  ],
+  "shared_training_populations": [
+    "3to1/debug",
+    "3to1/final_evaluation",
+    "10to1/debug",
+    "10to1/final_evaluation",
+    "30to1/debug",
+    "30to1/final_evaluation"
+  ],
+  "time_node_maps_may_differ_per_track": false,
+  "topology_may_be_rebuilt_per_track": false,
+  "topology_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology"
+}

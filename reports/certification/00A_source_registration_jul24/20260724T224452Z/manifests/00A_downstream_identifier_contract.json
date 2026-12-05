@@ -1,0 +1,25 @@
+{
+  "applies_to": [
+    "00B_entity_aware_sampling",
+    "00C_shared_graph_topology",
+    "01_simple_features",
+    "02_unsupervised_entity_embeddings",
+    "03_engineered_features",
+    "prepared_model_inputs",
+    "graph_click_node_index",
+    "model_predictions",
+    "explainability_outputs"
+  ],
+  "primary_click_identifier": "source_click_id",
+  "prohibited_join_keys": [
+    "dataframe_index",
+    "parquet_row_order",
+    "canonical_row_id",
+    "source_row_id",
+    "composite_feature_match"
+  ],
+  "project_name": "RAGFormer Praxis",
+  "required_downstream_join_key": "source_click_id",
+  "source_split_identifier": "source_split",
+  "traceability_identifier": "source_row_ordinal"
+}

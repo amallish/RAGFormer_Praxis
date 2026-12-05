@@ -1,0 +1,13 @@
+{
+  "00B_shared_training_independently_certified": true,
+  "certification_name": "RAGFormer Praxis 00B Shared-Training Independent Certification",
+  "checks": {
+    "contract_pass": true,
+    "legacy_memberships_removed": true,
+    "membership_integrity_pass": true,
+    "read_only_certification": true,
+    "required_paths_pass": true
+  },
+  "generated_utc": "2026-07-25T19:14:12.056976+00:00",
+  "resolved_00B_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling"
+}

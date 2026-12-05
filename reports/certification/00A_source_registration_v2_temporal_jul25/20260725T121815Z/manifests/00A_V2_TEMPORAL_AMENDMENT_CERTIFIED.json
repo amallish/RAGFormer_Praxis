@@ -1,0 +1,9 @@
+{
+  "00A_v2_final_independently_certified": true,
+  "00B_memberships_remain_valid": true,
+  "00C_rebuild_required": true,
+  "certified_utc": "2026-07-25T12:33:23.379996+00:00",
+  "run_id": "20260725T121815Z",
+  "stage": "00A_source_registration",
+  "version": "v2_temporal_amendment"
+}

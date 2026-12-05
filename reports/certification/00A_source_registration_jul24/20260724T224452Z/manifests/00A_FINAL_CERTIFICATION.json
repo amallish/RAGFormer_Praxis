@@ -1,0 +1,18 @@
+{
+  "00A_final_certified": true,
+  "certification_name": "RAGFormer Praxis 00A Source Registration Final Certification",
+  "generated_utc": "2026-07-24T22:50:56.830580+00:00",
+  "manifest_certified": true,
+  "project_name": "RAGFormer Praxis",
+  "registered_checksums_certified": true,
+  "run_id": "20260724T224452Z",
+  "safe_for_00B": true,
+  "source_checksums_certified": true,
+  "source_click_id_certified": true,
+  "source_columns_preserved": true,
+  "source_or_registered_files_modified": false,
+  "source_row_ordinal_certified": true,
+  "source_rows_preserved": true,
+  "source_split_certified": true,
+  "storage_contract_certified": true
+}

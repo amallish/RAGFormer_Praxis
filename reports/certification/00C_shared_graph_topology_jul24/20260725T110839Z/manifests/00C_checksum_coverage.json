@@ -1,0 +1,7 @@
+{
+  "indexed_parquet_count": 152,
+  "missing_from_index": [],
+  "missing_physical_files": [],
+  "pass": true,
+  "physical_parquet_count": 152
+}

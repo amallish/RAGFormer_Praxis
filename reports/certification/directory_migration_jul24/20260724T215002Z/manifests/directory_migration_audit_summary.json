@@ -1,0 +1,38 @@
+{
+  "checksum_audit": {
+    "failures": 0,
+    "files_hashed": 132
+  },
+  "generated_utc": "2026-07-24T21:50:52.414118+00:00",
+  "inventory": {
+    "directory_count": 642,
+    "file_count": 136,
+    "inventory_errors": 0,
+    "total_entries": 778,
+    "total_file_bytes": 2653735645,
+    "total_file_size": "2.47 GB"
+  },
+  "migration_proposal": {
+    "migrate_to_temporary": 1,
+    "retain": 431,
+    "review_required": 209
+  },
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "run_id": "20260724T215002Z",
+  "safety": {
+    "copy_approved_small_files": false,
+    "create_target_directories": false,
+    "move_or_delete_anything": false
+  },
+  "schema_audit": {
+    "files_inspected": 25,
+    "source_click_id_present_count": 3,
+    "source_row_ordinal_present_count": 0
+  },
+  "target_structure": {
+    "existing_target_directories": 7,
+    "missing_target_directories": 89,
+    "target_directory_count": 96
+  }
+}

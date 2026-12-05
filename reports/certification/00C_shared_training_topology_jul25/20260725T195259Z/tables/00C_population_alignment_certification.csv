@@ -1,0 +1,7 @@
+population,expected_rows,actual_rows,missing_rows,extra_rows,pass
+3to1,1081024,1081024,0,0,True
+10to1,2972816,2972816,0,0,True
+30to1,8377936,8377936,0,0,True
+debug_validation,100000,100000,0,0,True
+validation_full,18884196,18884196,0,0,True
+test_full,53016937,53016937,0,0,True

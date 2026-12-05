@@ -1,0 +1,5 @@
+check,pass
+build_certification_passed,True
+completion_marker_passed,True
+manifest_topology_root_matches,True
+manifest_shared_training_contract,True

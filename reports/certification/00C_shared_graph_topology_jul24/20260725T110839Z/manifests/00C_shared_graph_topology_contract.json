@@ -1,0 +1,39 @@
+{
+  "click_node_key": "source_click_id",
+  "contract_name": "RAGFormer Praxis 00C Shared Graph Topology Contract",
+  "debug_evaluation_policy": {
+    "test": "not evaluated",
+    "validation": "sampled validation prepared downstream"
+  },
+  "entity_node_maps_owned_by": "registered train",
+  "evaluation_populations": {
+    "test": "full registered test",
+    "validation": "full registered validation"
+  },
+  "final_evaluation_policy": {
+    "test": "full test topology",
+    "validation": "full validation topology"
+  },
+  "graph_specific_sampling_allowed": false,
+  "model_evaluation_performed_in_00C": false,
+  "model_families": [
+    "HGAT",
+    "RAGFormer",
+    "RAGFormer_Contrastive"
+  ],
+  "project_name": "RAGFormer Praxis",
+  "representation_specific_topology_allowed": false,
+  "representation_tracks": [
+    "simple_features",
+    "unsupervised_entity_embeddings",
+    "engineered_features"
+  ],
+  "time_node_maps_cover": [
+    "registered train",
+    "registered validation",
+    "registered test"
+  ],
+  "traceability_identifier_excluded": "source_row_ordinal",
+  "training_populations_owned_by": "certified 00B membership lists",
+  "unknown_local_node_id": 0
+}

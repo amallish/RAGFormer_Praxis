@@ -1,0 +1,17 @@
+ratio,population,transition,count,population_total,percentage_of_population
+3to1,Fraud,Detected by both,85492,133967,63.81571581061007
+3to1,Fraud,Recovered by BCL,15772,133967,11.773048586592221
+3to1,Fraud,Lost under BCL,1466,133967,1.094299342375361
+3to1,Fraud,Missed by both,31237,133967,23.316936260422345
+3to1,Legitimate,Rejected by both,52450821,52882970,99.18282010257745
+3to1,Legitimate,New BCL false positive,139333,52882970,0.2634742337656149
+3to1,Legitimate,Original-only false positive,29347,52882970,0.05549423566792864
+3to1,Legitimate,False positive under both,263469,52882970,0.4982114279890104
+10to1,Fraud,Detected by both,69386,133967,51.79335209417244
+10to1,Fraud,Recovered by BCL,7075,133967,5.2811513283121965
+10to1,Fraud,Lost under BCL,22462,133967,16.766815708346087
+10to1,Fraud,Missed by both,35044,133967,26.15868086916927
+10to1,Legitimate,Rejected by both,52521160,52882970,99.31582889538919
+10to1,Legitimate,New BCL false positive,124400,52882970,0.23523640975535226
+10to1,Legitimate,Original-only false positive,121704,52882970,0.2301383602320369
+10to1,Legitimate,False positive under both,115706,52882970,0.21879633462341466

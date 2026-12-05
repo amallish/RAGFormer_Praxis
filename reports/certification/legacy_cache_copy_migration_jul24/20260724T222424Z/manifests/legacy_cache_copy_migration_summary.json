@@ -1,0 +1,29 @@
+{
+  "destination_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/cache/legacy_root_cache",
+  "execution": {
+    "copy_approved_files": true,
+    "delete_files": false,
+    "dry_run": false,
+    "modify_registry": false,
+    "move_files": false
+  },
+  "generated_utc": "2026-07-24T22:24:32.275955+00:00",
+  "legacy_source_preserved": true,
+  "prepared_inputs_excluded": true,
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "results": {
+    "copied_and_verified_count": 0,
+    "dry_run_not_copied_count": 0,
+    "failure_count": 0,
+    "skipped_existing_identical_count": 0
+  },
+  "run_id": "20260724T222424Z",
+  "selection": {
+    "approved_file_count": 0,
+    "total_selected_bytes": 0,
+    "total_selected_size": "0.00 B"
+  },
+  "source_reconciliation_run": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/legacy_path_reconciliation_jul24/20260724T222021Z",
+  "source_root": "/content/drive/MyDrive/RAGFormer_Praxis/cache"
+}

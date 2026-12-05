@@ -1,0 +1,6 @@
+model,representation,ratio
+RAGFormer,engineered_features,3to1
+RAGFormer,engineered_features,10to1
+RAGFormer,unsupervised_entity_embeddings,3to1
+RAGFormer,unsupervised_entity_embeddings,10to1
+RAGFormer,unsupervised_entity_embeddings,30to1

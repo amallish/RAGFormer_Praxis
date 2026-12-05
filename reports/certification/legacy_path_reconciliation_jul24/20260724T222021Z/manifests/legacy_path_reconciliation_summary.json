@@ -1,0 +1,48 @@
+{
+  "decisions": {
+    "review_container": 168
+  },
+  "duplicates": {
+    "cross_root_exact_duplicate_groups": 0
+  },
+  "generated_utc": "2026-07-24T22:20:29.860788+00:00",
+  "inventory": {
+    "total_bytes": 0,
+    "total_entries": 168,
+    "total_files": 0
+  },
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "references": {
+    "legacy_reference_count": 0
+  },
+  "root_status": {
+    "approved_data_cache": {
+      "exists": true,
+      "is_directory": true,
+      "path": "/content/drive/MyDrive/RAGFormer_Praxis/data/cache"
+    },
+    "legacy_prepared_inputs": {
+      "exists": true,
+      "is_directory": true,
+      "path": "/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs"
+    },
+    "legacy_root_cache": {
+      "exists": true,
+      "is_directory": true,
+      "path": "/content/drive/MyDrive/RAGFormer_Praxis/cache"
+    }
+  },
+  "run_id": "20260724T222021Z",
+  "safety": {
+    "apply_reconciliation": false,
+    "copy_files": false,
+    "delete_files": false,
+    "modify_registry": false,
+    "move_files": false
+  },
+  "schemas": {
+    "files_inspected": 0,
+    "source_click_id_present": 0
+  }
+}

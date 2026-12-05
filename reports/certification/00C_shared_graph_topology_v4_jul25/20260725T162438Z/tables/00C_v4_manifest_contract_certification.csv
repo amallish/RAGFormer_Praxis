@@ -1,0 +1,16 @@
+severity,check,pass
+CRITICAL,source_click_id_is_key,True
+CRITICAL,source_row_ordinal_excluded,True
+CRITICAL,temporal_columns_match,True
+CRITICAL,temporal_recalculation_not_performed,True
+CRITICAL,bucket_start_prohibited,True
+CRITICAL,graph_specific_sampling_prohibited,True
+CRITICAL,representation_specific_topology_prohibited,True
+CRITICAL,shared_across_tracks,True
+CRITICAL,physical_topology_root_certified,True
+ADVISORY,topology_root_exact_match,False
+ADVISORY,topology_root_is_recognized_legacy_v3,False
+ADVISORY,00A_reference_present,True
+ADVISORY,00B_reference_present,True
+ADVISORY,manifest_filename_is_v4,False
+ADVISORY,certification_filename_is_v4,False

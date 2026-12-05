@@ -1,0 +1,4 @@
+split,rows_seen,expected_rows,source_click_id_failures,source_row_ordinal_failures,source_split_failures,null_failures,pass
+train,103694189,103694189,0,0,0,0,True
+validation,18884196,18884196,0,0,0,0,True
+test,53016937,53016937,0,0,0,0,True

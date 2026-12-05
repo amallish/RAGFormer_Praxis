@@ -1,0 +1,7 @@
+execution_mode,smaller_ratio,larger_ratio,missing_from_larger,pass
+debug,3to1,10to1,0,True
+debug,10to1,30to1,0,True
+debug,3to1,30to1,0,True
+final_evaluation,3to1,10to1,0,True
+final_evaluation,10to1,30to1,0,True
+final_evaluation,3to1,30to1,0,True

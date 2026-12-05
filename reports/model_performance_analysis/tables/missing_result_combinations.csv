@@ -1,0 +1,5 @@
+model,representation,ratio,test_pr_auc,test_f2,test_result_available
+MLP,unsupervised_entity_embeddings,30to1,,,False
+RAGFormer,simple_features,30to1,,,False
+RAGFormer,engineered_features,3to1,,,False
+RAGFormer,unsupervised_entity_embeddings,30to1,,,False

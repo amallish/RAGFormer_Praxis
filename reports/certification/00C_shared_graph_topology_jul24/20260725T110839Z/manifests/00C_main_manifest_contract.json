@@ -1,0 +1,9 @@
+{
+  "expected_tracks_match": true,
+  "graph_specific_sampling_prohibited": true,
+  "pass": true,
+  "representation_specific_topology_prohibited": true,
+  "shared_across_tracks": true,
+  "source_click_id_is_key": true,
+  "source_row_ordinal_not_used": true
+}

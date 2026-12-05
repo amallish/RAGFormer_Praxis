@@ -1,0 +1,4 @@
+split,rows_compared,expected_rows,batch_count,source_click_id_mismatches,source_row_ordinal_mismatches,source_split_mismatches,pass
+train,103694189,103694189,104,0,0,0,True
+validation,18884196,18884196,19,0,0,0,True
+test,53016937,53016937,54,0,0,0,True

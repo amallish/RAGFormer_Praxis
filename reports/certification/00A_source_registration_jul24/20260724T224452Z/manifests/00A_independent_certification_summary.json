@@ -1,0 +1,60 @@
+{
+  "00A_independently_certified": true,
+  "cache_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/cache/source_registration",
+  "certification_name": "RAGFormer Praxis 00A Independent Source Registration Certification",
+  "checks": {
+    "build_certification_pass": true,
+    "checksum_pass": true,
+    "completion_marker_pass": true,
+    "global_uniqueness_pass": true,
+    "identifier_pass": true,
+    "manifest_consistency_pass": true,
+    "required_paths_pass": true,
+    "row_count_pass": true,
+    "schema_pass": true,
+    "source_value_preservation_pass": true,
+    "storage_boundary_pass": true
+  },
+  "generated_utc": "2026-07-24T22:50:56.801537+00:00",
+  "identifier_contract": {
+    "applies_to": [
+      "00B_entity_aware_sampling",
+      "00C_shared_graph_topology",
+      "01_simple_features",
+      "02_unsupervised_entity_embeddings",
+      "03_engineered_features",
+      "prepared_model_inputs",
+      "graph_click_node_index",
+      "model_predictions",
+      "explainability_outputs"
+    ],
+    "primary_click_identifier": "source_click_id",
+    "prohibited_join_keys": [
+      "dataframe_index",
+      "parquet_row_order",
+      "canonical_row_id",
+      "source_row_id",
+      "composite_feature_match"
+    ],
+    "project_name": "RAGFormer Praxis",
+    "required_downstream_join_key": "source_click_id",
+    "source_split_identifier": "source_split",
+    "traceability_identifier": "source_row_ordinal"
+  },
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "read_only_certification": true,
+  "registered_files": {
+    "test": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/test/test_registered.parquet",
+    "train": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/train/train_registered.parquet",
+    "validation": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/validation/validation_registered.parquet"
+  },
+  "registered_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration",
+  "run_id": "20260724T224452Z",
+  "source_files": {
+    "test": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/test_full.parquet",
+    "train": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/train_full.parquet",
+    "validation": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/validation_full.parquet"
+  },
+  "total_rows": 175595322
+}

@@ -1,0 +1,4 @@
+Ratio,Original PR-AUC,Contrastive PR-AUC,Original F2,Contrastive F2,Δ PR-AUC,Δ F2,PR-AUC Change (%),F2 Change (%)
+3:1,0.449,0.449,0.475,0.475,0.0,0.0,0.0,0.0
+10:1,0.516,0.516,0.531,0.531,0.0,0.0,0.0,0.0
+30:1,0.507,0.507,0.395,0.395,0.0,0.0,0.0,0.0

@@ -1,0 +1,5 @@
+population,path,row_count,distinct_ids,unique_ids,positive_count,negative_count
+3to1,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/shared/train_membership.parquet,1081024,1081024,True,,
+10to1,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/shared/train_membership.parquet,2972816,2972816,True,,
+30to1,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/shared/train_membership.parquet,8377936,8377936,True,,
+debug_validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/debug_validation/shared/debug_validation_membership.parquet,100000,100000,True,35229.0,64771.0

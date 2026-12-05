@@ -1,0 +1,13 @@
+{
+  "audit_certified": true,
+  "certification_name": "RAGFormer Praxis Directory Migration Audit Jul 24",
+  "checksum_failure_count": 0,
+  "inventory_completed": true,
+  "inventory_error_count": 0,
+  "migration_map_generated": true,
+  "no_automatic_copy": true,
+  "non_destructive_mode": true,
+  "project_root_exists": true,
+  "run_id": "20260724T215002Z",
+  "target_structure_defined": true
+}

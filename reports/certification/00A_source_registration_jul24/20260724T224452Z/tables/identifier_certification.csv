@@ -1,0 +1,4 @@
+split,rows_seen,expected_rows,minimum_source_click_id,expected_minimum_source_click_id,maximum_source_click_id,expected_maximum_source_click_id,minimum_source_row_ordinal,maximum_source_row_ordinal,expected_maximum_source_row_ordinal,source_click_id_sequence_failures,source_row_ordinal_sequence_failures,source_split_failures,null_count,pass
+train,103694189,103694189,0,0,103694188,103694188,0,103694188,103694188,0,0,0,0,True
+validation,18884196,18884196,103694189,103694189,122578384,122578384,0,18884195,18884195,0,0,0,0,True
+test,53016937,53016937,122578385,122578385,175595321,175595321,0,53016936,53016936,0,0,0,0,True

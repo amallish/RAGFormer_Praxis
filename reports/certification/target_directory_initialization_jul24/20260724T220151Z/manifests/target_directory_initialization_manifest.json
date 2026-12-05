@@ -1,0 +1,50 @@
+{
+  "architecture": "Jul 24 Final Structure and Registry",
+  "artifacts": {
+    "creation_audit": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/target_directory_initialization_jul24/20260724T220151Z/tables/target_directory_creation_audit.csv",
+    "idempotence_audit": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/target_directory_initialization_jul24/20260724T220151Z/tables/target_directory_idempotence_audit.csv",
+    "metric_directory_audit": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/target_directory_initialization_jul24/20260724T220151Z/tables/metric_directory_audit.csv",
+    "model_output_audit": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/target_directory_initialization_jul24/20260724T220151Z/tables/model_output_isolation_audit.csv",
+    "pre_initialization_state": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/target_directory_initialization_jul24/20260724T220151Z/tables/target_directories_pre_initialization.csv",
+    "ratio_mode_audit": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/target_directory_initialization_jul24/20260724T220151Z/tables/ratio_mode_directory_audit.csv"
+  },
+  "created_directory_count": 809,
+  "execution_modes": [
+    "debug",
+    "final_evaluation"
+  ],
+  "failed_directory_count": 0,
+  "generated_utc": "2026-07-24T22:02:00.571718+00:00",
+  "manifest_name": "RAGFormer Praxis Target Directory Initialization Jul 24",
+  "model_families": [
+    "ML",
+    "MLP",
+    "HGAT",
+    "RAGFormer",
+    "RAGFormer_Contrastive"
+  ],
+  "mutation_policy": {
+    "directories_created": true,
+    "files_copied": false,
+    "files_deleted": false,
+    "files_moved": false,
+    "registry_modified": false
+  },
+  "project_name": "RAGFormer Praxis",
+  "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+  "representation_tracks": [
+    "simple_features",
+    "unsupervised_entity_embeddings",
+    "engineered_features"
+  ],
+  "retained_existing_directory_count": 12,
+  "run_id": "20260724T220151Z",
+  "source_review_certified": true,
+  "source_review_run": "/content/drive/MyDrive/RAGFormer_Praxis/reports/certification/directory_migration_jul24/migration_plan_reviews/20260724T215716Z",
+  "target_directory_count": 821,
+  "training_ratios": [
+    "3to1",
+    "10to1",
+    "30to1"
+  ]
+}

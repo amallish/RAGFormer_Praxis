@@ -1,0 +1,10 @@
+Model,Representation,Ratio,Test PR-AUC,Test F2,Test F1,Weighted F1,Accuracy,ROC-AUC,Precision,Recall,Specificity
+CatBoost,Engineered,10:1,0.585,0.587,0.556,0.998,0.998,0.969,0.510,0.610,0.999
+XGBoost,Engineered,10:1,0.578,0.578,0.562,0.998,0.998,0.970,0.536,0.590,0.999
+LightGBM,Engineered,10:1,0.577,0.573,0.565,0.998,0.998,0.969,0.553,0.578,0.999
+CatBoost,Simple,10:1,0.546,0.580,0.517,0.997,0.997,0.965,0.438,0.631,0.998
+RandomForest,Unsupervised Embeddings,10:1,0.529,0.572,0.486,0.997,0.997,0.960,0.389,0.648,0.997
+XGBoost,Simple,10:1,0.527,0.563,0.506,0.997,0.997,0.966,0.433,0.609,0.998
+LightGBM,Simple,10:1,0.526,0.560,0.502,0.997,0.997,0.966,0.428,0.607,0.998
+MLP,Unsupervised Embeddings,10:1,0.516,0.569,0.494,0.997,0.997,0.964,0.406,0.632,0.998
+RAGFormer,Unsupervised Embeddings,10:1,0.516,0.531,0.397,0.996,0.995,0.957,0.279,0.686,0.996

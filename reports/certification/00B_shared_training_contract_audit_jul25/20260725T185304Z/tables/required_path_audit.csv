@@ -1,0 +1,10 @@
+artifact,path,exists
+registered_train,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/train/train_registered.parquet,True
+registered_validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/validation/validation_registered.parquet,True
+registered_test,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/test/test_registered.parquet,True
+3to1_debug_membership,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/debug/3to1_debug_membership.parquet,True
+3to1_final_evaluation_membership,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/final_evaluation/3to1_final_evaluation_membership.parquet,True
+10to1_debug_membership,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/debug/10to1_debug_membership.parquet,True
+10to1_final_evaluation_membership,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/final_evaluation/10to1_final_evaluation_membership.parquet,True
+30to1_debug_membership,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/debug/30to1_debug_membership.parquet,True
+30to1_final_evaluation_membership,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/final_evaluation/30to1_final_evaluation_membership.parquet,True

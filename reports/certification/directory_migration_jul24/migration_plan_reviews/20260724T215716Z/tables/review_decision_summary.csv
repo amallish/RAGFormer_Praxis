@@ -1,0 +1,7 @@
+review_decision,review_priority,directory_count,total_bytes,total_size
+approve_retain,low,431,2653064119,2.47 GB
+hold_for_rebuild,critical,18,2651874025,2.47 GB
+hold_for_manual_review,medium,19,2651780000,2.47 GB
+hold_for_manual_review,high,14,1726199565,1.61 GB
+approve_archive,medium,19,2793938,2.66 MB
+approve_migrate_to_cache,medium,140,0,0.00 B

@@ -1,0 +1,5 @@
+transition,10to1,3to1
+Detected by both,69386,85492
+Recovered by BCL,7075,15772
+Lost under BCL,22462,1466
+Missed by both,35044,31237

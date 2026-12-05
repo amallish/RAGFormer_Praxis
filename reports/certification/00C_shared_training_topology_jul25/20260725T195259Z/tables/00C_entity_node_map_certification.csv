@@ -1,0 +1,6 @@
+entity_type,columns,row_count,pass
+ip,"[""local_node_id"", ""raw_entity_value"", ""is_unknown""]",187455,True
+app,"[""local_node_id"", ""raw_entity_value"", ""is_unknown""]",656,True
+device,"[""local_node_id"", ""raw_entity_value"", ""is_unknown""]",2764,True
+os,"[""local_node_id"", ""raw_entity_value"", ""is_unknown""]",629,True
+channel,"[""local_node_id"", ""raw_entity_value"", ""is_unknown""]",194,True

@@ -1,0 +1,24 @@
+{
+  "00B_responsibility": "Define frozen training memberships only; perform no model evaluation.",
+  "contract_name": "RAGFormer Praxis Evaluation-Stage Contract",
+  "debug": {
+    "dissertation_reporting_permitted": false,
+    "evaluation_in_00B_performed": false,
+    "full_validation_permitted": false,
+    "test_evaluation_permitted": false,
+    "test_population": "not used",
+    "training_population": "debug membership for the selected training ratio",
+    "validation_population": "sampled validation"
+  },
+  "final_evaluation": {
+    "dissertation_reporting_permitted": true,
+    "evaluation_in_00B_performed": false,
+    "full_test_required": true,
+    "full_validation_required": true,
+    "test_population": "full test",
+    "training_population": "final_evaluation membership for the selected training ratio",
+    "validation_population": "full validation"
+  },
+  "membership_scope": "Membership execution_mode describes the training population only.",
+  "project_name": "RAGFormer Praxis"
+}

@@ -1,0 +1,47 @@
+{
+  "stage": "03_final_splits_attribution_eda",
+  "created_at_utc": "2026-11-27T10:38:09.883204+00:00",
+  "selected_split": "B_day7_70pct_day8_train_30pct_day8_val_day9_test",
+  "source_parquet": {
+    "train": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/train_full.parquet",
+    "val": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/validation_full.parquet",
+    "test": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/test_full.parquet"
+  },
+  "source_partitions_read_only": true,
+  "target_column": "is_attributed",
+  "target_meaning": {
+    "1": "recorded attributed app install",
+    "0": "no recorded attributed app install"
+  },
+  "verified_click_fraud_label_available": false,
+  "minimum_clicks_per_ranked_entity": 100,
+  "summary": [
+    {
+      "split": "train",
+      "rows": 103694189,
+      "attributed_installs": 270256,
+      "no_recorded_attribution": 103423933,
+      "attribution_rate": 0.0026062791233171225,
+      "first_click_utc": "2017-11-07T00:00:00+00:00",
+      "last_click_utc": "2017-11-08T13:25:57+00:00"
+    },
+    {
+      "split": "val",
+      "rows": 18884196,
+      "attributed_installs": 35229,
+      "no_recorded_attribution": 18848967,
+      "attribution_rate": 0.0018655281908745282,
+      "first_click_utc": "2017-11-08T13:25:58+00:00",
+      "last_click_utc": "2017-11-08T23:59:59+00:00"
+    },
+    {
+      "split": "test",
+      "rows": 53016937,
+      "attributed_installs": 133967,
+      "no_recorded_attribution": 52882970,
+      "attribution_rate": 0.0025268717428922763,
+      "first_click_utc": "2017-11-09T00:00:00+00:00",
+      "last_click_utc": "2017-11-09T16:00:00+00:00"
+    }
+  ]
+}

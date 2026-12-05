@@ -1,0 +1,12 @@
+contract_check,pass
+derived_once_in_00A,True
+source_column_is_click_time,True
+hour_defined,True
+minute_defined,True
+minute_15_bucket_defined,True
+minute_5_bucket_defined,True
+hour_sin_defined,True
+hour_cos_defined,True
+day_not_approved,True
+day_of_week_not_approved,True
+downstream_recalculation_prohibited,True

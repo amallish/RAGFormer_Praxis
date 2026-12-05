@@ -1,0 +1,4 @@
+split,source_rows,registered_rows,difference,pass
+train,103694189,103694189,0,True
+validation,18884196,18884196,0,True
+test,53016937,53016937,0,True

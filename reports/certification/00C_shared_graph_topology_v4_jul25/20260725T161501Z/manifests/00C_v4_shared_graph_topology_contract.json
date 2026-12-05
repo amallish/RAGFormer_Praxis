@@ -1,0 +1,27 @@
+{
+  "bucket_start_allowed": false,
+  "build_manifest_recorded_topology_root": ".",
+  "certified_temporal_columns": [
+    "hour",
+    "minute_15_bucket",
+    "minute_5_bucket"
+  ],
+  "click_node_key": "source_click_id",
+  "contract_name": "RAGFormer Praxis 00C v4 Certified Shared Graph Topology Contract",
+  "exact_manifest_topology_root_match": false,
+  "legacy_manifest_metadata_accepted": true,
+  "legacy_v3_manifest_root_recognized": false,
+  "manifest_path_is_advisory_only": true,
+  "project_name": "RAGFormer Praxis",
+  "recorded_topology_root_recognized": false,
+  "representation_tracks": [
+    "simple_features",
+    "unsupervised_entity_embeddings",
+    "engineered_features"
+  ],
+  "sampling_may_be_repeated_per_track": false,
+  "source_row_ordinal_used": false,
+  "temporal_recalculation_allowed": false,
+  "topology_may_be_rebuilt_per_track": false,
+  "topology_root": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology"
+}

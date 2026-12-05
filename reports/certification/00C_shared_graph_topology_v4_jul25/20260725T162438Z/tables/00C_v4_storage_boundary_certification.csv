@@ -1,0 +1,3 @@
+artifact,path,pass
+fixed_topology_root,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology,True
+changeable_topology_cache,/content/drive/MyDrive/RAGFormer_Praxis/data/cache/shared_graph_topology,True

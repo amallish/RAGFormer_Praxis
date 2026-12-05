@@ -1,0 +1,4 @@
+Model,Representation,Ratio,Test PR-AUC,Test F2,Test F1,Weighted F1,Accuracy,ROC-AUC,Precision,Recall,Specificity
+RAGFormer,Unsupervised Entity Embeddings,3:1,0.449,0.475,0.339,0.995,0.994,0.957,0.229,0.649,0.994
+RAGFormer,Unsupervised Entity Embeddings,10:1,0.516,0.531,0.397,0.996,0.995,0.957,0.279,0.686,0.996
+RAGFormer,Unsupervised Entity Embeddings,30:1,0.507,0.395,0.481,0.998,0.998,0.96,0.753,0.353,1.0

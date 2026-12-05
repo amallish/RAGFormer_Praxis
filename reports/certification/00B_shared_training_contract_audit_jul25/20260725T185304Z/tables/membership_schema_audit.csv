@@ -1,0 +1,7 @@
+ratio,mode,path,columns,has_source_click_id,has_source_split,has_target
+3to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/debug/3to1_debug_membership.parquet,"[""source_click_id"", ""training_ratio"", ""execution_mode""]",True,False,False
+3to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/final_evaluation/3to1_final_evaluation_membership.parquet,"[""source_click_id"", ""training_ratio"", ""execution_mode""]",True,False,False
+10to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/debug/10to1_debug_membership.parquet,"[""source_click_id"", ""training_ratio"", ""execution_mode""]",True,False,False
+10to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/final_evaluation/10to1_final_evaluation_membership.parquet,"[""source_click_id"", ""training_ratio"", ""execution_mode""]",True,False,False
+30to1,debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/debug/30to1_debug_membership.parquet,"[""source_click_id"", ""training_ratio"", ""execution_mode""]",True,False,False
+30to1,final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/final_evaluation/30to1_final_evaluation_membership.parquet,"[""source_click_id"", ""training_ratio"", ""execution_mode""]",True,False,False

@@ -1,0 +1,18 @@
+{
+  "00C_decision": "00C_SHARED_TRAINING_TOPOLOGY_AMENDMENT_REQUIRED",
+  "00C_reason": "At least one debug/final membership pair differs. The current 00C training populations violate the shared-training contract.",
+  "all_debug_final_membership_pairs_identical": false,
+  "audit_name": "00B Shared-Training and Debug-Validation Contract Audit",
+  "generated_utc": "2026-07-25T18:56:24.760389+00:00",
+  "pinned_contract": {
+    "debug_test": null,
+    "debug_training": "same shared ratio-specific training population",
+    "debug_validation": "sampled validation",
+    "final_test": "full test",
+    "final_training": "same shared ratio-specific training population",
+    "final_validation": "full validation"
+  },
+  "project_name": "RAGFormer Praxis",
+  "sampled_validation_membership_exists": false,
+  "validation_decision": "SAMPLED_VALIDATION_MEMBERSHIP_MISSING"
+}

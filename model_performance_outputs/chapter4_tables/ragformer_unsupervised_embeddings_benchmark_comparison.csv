@@ -1,0 +1,7 @@
+Model,Representation,Ratio,Test PR-AUC,Test F2,Test F1,Weighted F1,Accuracy,ROC-AUC,Precision,Recall,Specificity
+RandomForest,Unsupervised Embeddings,30:1,0.533,0.573,0.476,0.997,0.996,0.959,0.372,0.662,0.997
+RandomForest,Unsupervised Embeddings,10:1,0.529,0.572,0.486,0.997,0.997,0.960,0.389,0.648,0.997
+MLP,Unsupervised Embeddings,30:1,0.523,0.568,0.503,0.997,0.997,0.965,0.423,0.621,0.998
+MLP,Unsupervised Embeddings,10:1,0.516,0.569,0.494,0.997,0.997,0.964,0.406,0.632,0.998
+RAGFormer,Unsupervised Embeddings,10:1,0.516,0.531,0.397,0.996,0.995,0.957,0.279,0.686,0.996
+RAGFormer,Unsupervised Embeddings,30:1,0.507,0.395,0.481,0.998,0.998,0.960,0.753,0.353,1.000

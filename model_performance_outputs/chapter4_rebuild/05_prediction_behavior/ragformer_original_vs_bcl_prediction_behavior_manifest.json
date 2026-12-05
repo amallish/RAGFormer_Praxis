@@ -1,0 +1,40 @@
+{
+  "analysis": "RAGFormer Original vs BCL paired prediction behavior",
+  "inference_rerun": false,
+  "negatives": 52882970,
+  "official_artifacts_modified": false,
+  "population": "FULL_NATURAL_TEST",
+  "positives": 133967,
+  "prediction_paths": {
+    "bcl_10to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/10to1/05B_final_ragformer_contrastive/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_10to1_e492e3230d91_v6_resumable/final_test_evaluation/test_predictions.parquet",
+    "bcl_3to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/3to1/05B_final_ragformer_contrastive/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_3to1_33c99d899222_v6_resumable/final_test_evaluation/test_predictions.parquet",
+    "original_10to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/10to1/05A_final_ragformer_benchmarks/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_10to1_991ea3dddcaf_v4/final_test_evaluation/test_predictions.parquet",
+    "original_3to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/3to1/05A_final_ragformer_benchmarks/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_3to1_09f77f0afd17_v4/final_test_evaluation/test_predictions.parquet"
+  },
+  "ratios": [
+    "3to1",
+    "10to1"
+  ],
+  "representation": "unsupervised_entity_embeddings",
+  "rows": 53016937,
+  "status": "COMPLETE",
+  "tables": {
+    "fraud_transitions": "/content/drive/MyDrive/RAGFormer_Praxis/model_performance_outputs/chapter4_rebuild/02_tables/ragformer_original_vs_bcl_fraud_transitions.csv",
+    "legitimate_transitions": "/content/drive/MyDrive/RAGFormer_Praxis/model_performance_outputs/chapter4_rebuild/02_tables/ragformer_original_vs_bcl_legitimate_transitions.csv",
+    "score_quantiles": "/content/drive/MyDrive/RAGFormer_Praxis/model_performance_outputs/chapter4_rebuild/02_tables/ragformer_original_vs_bcl_score_quantiles.csv",
+    "summary": "/content/drive/MyDrive/RAGFormer_Praxis/model_performance_outputs/chapter4_rebuild/02_tables/ragformer_original_vs_bcl_prediction_behavior_summary.csv",
+    "transitions": "/content/drive/MyDrive/RAGFormer_Praxis/model_performance_outputs/chapter4_rebuild/02_tables/ragformer_original_vs_bcl_prediction_transitions.csv"
+  },
+  "threshold_optimization": false,
+  "thresholds": {
+    "10to1": {
+      "bcl": 0.45,
+      "original": 0.64
+    },
+    "3to1": {
+      "bcl": 0.8,
+      "original": 0.77
+    }
+  },
+  "training_rerun": false
+}

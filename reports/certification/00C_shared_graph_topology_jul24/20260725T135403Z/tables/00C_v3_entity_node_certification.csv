@@ -1,0 +1,6 @@
+entity_type,path,row_count,distinct_node_ids,distinct_raw_values,min_node_id,max_node_id,zero_id_rows,valid_unknown_rows,invalid_unknown_flags,pass
+ip,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/entity_node_maps/ip_node_map.parquet,187455,187455,187454,0,187454,1,1,0,True
+app,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/entity_node_maps/app_node_map.parquet,656,656,655,0,655,1,1,0,True
+device,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/entity_node_maps/device_node_map.parquet,2764,2764,2763,0,2763,1,1,0,True
+os,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/entity_node_maps/os_node_map.parquet,629,629,628,0,628,1,1,0,True
+channel,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_shared_graph_topology/entity_node_maps/channel_node_map.parquet,194,194,193,0,193,1,1,0,True

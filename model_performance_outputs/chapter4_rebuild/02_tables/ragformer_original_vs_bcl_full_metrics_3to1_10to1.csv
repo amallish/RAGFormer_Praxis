@@ -1,0 +1,5 @@
+Ratio,RAGFormer Variant,PR-AUC,F2,F1,Precision,Recall,Specificity,Accuracy,ROC-AUC
+3:1,Original,0.449,0.475,0.339,0.229,0.649,0.994,0.994,0.957
+3:1,Balanced Contrastive (BCL),0.428,0.487,0.317,0.201,0.756,0.992,0.992,0.958
+10:1,Original,0.516,0.531,0.397,0.279,0.686,0.996,0.995,0.957
+10:1,Balanced Contrastive (BCL),0.447,0.448,0.339,0.242,0.571,0.995,0.994,0.955

@@ -1,0 +1,245 @@
+{
+  "project": {
+    "name": "RAGFormer_Praxis",
+    "project_root": "/content/drive/MyDrive/RAGFormer_Praxis",
+    "registry_version": "4.2.0",
+    "schema_version": "1.0.0",
+    "random_seed": 42,
+    "label_column": "is_attributed",
+    "row_id_column": "source_row_id",
+    "description": "Package-based project registry using Source Dataset terminology."
+  },
+  "experimental_dimensions": {
+    "ratios": [
+      "3to1",
+      "10to1",
+      "30to1"
+    ],
+    "representations": [
+      "simple",
+      "engineered",
+      "embeddings",
+      "graph"
+    ],
+    "models": [
+      "ML",
+      "MLP",
+      "HGAT",
+      "RAGFormer",
+      "RAGFormer_Contrastive"
+    ],
+    "stages": [
+      "debug",
+      "evaluation",
+      "explainability"
+    ],
+    "entity_types": [
+      "ip",
+      "app",
+      "device",
+      "os",
+      "channel"
+    ]
+  },
+  "source_files": {
+    "train": "data/datasets/Source_Dataset_Splits/train_full.parquet",
+    "validation": "data/datasets/Source_Dataset_Splits/validation_full.parquet",
+    "test": "data/datasets/Source_Dataset_Splits/test_full.parquet"
+  },
+  "prepared_file_names": {
+    "train": "train_sampled.parquet",
+    "validation": "validation_sampled.parquet"
+  },
+  "directory_contract": {
+    "static": [
+      "registry",
+      "registry/versions",
+      "registry/migrations",
+      "registry/schemas",
+      "registry/manifests",
+      "data",
+      "data/datasets",
+      "data/datasets/Source_Dataset_Splits",
+      "data/datasets/Simple_Features",
+      "data/datasets/Engineered_Features",
+      "data/datasets/Unsupervised_Entity_Embeddings",
+      "data/datasets/Unsupervised_Entity_Embeddings/entity_embeddings",
+      "data/datasets/Unsupervised_Entity_Embeddings/click_embeddings",
+      "data/datasets/Unsupervised_Entity_Embeddings/mappings",
+      "data/datasets/Graph",
+      "data/datasets/Graph/topology",
+      "data/datasets/Graph/node_features",
+      "data/datasets/Graph/node_features/simple",
+      "data/datasets/Graph/node_features/engineered",
+      "data/datasets/Graph/node_features/embeddings",
+      "data/datasets/Graph/masks",
+      "data/datasets/Graph/metadata",
+      "data/prepared_model_inputs",
+      "cache",
+      "cache/shared",
+      "cache/shared/dataframe_chunks",
+      "cache/shared/sampled_indices",
+      "cache/shared/sampled_manifests",
+      "cache/shared/temporary",
+      "cache/embeddings",
+      "cache/embeddings/lookup_tables",
+      "cache/embeddings/merged_batches",
+      "cache/embeddings/temporary",
+      "cache/graph",
+      "cache/graph/edge_indices",
+      "cache/graph/node_tensors",
+      "cache/graph/pyg_objects",
+      "cache/graph/neighbor_sampling",
+      "cache/graph/temporary",
+      "model_outputs",
+      "reports",
+      "reports/tables",
+      "reports/figures",
+      "reports/dissertation",
+      "reports/summaries",
+      "reports/comparisons",
+      "figures",
+      "logs",
+      "logs/registry",
+      "logs/sampling",
+      "logs/features",
+      "logs/embeddings",
+      "logs/graph",
+      "logs/training",
+      "logs/evaluation",
+      "logs/explainability"
+    ],
+    "prepared_ratio_subdirectories": [
+      "manifests",
+      "simple",
+      "engineered",
+      "embeddings",
+      "graph"
+    ],
+    "cache_model_subdirectories": [
+      "intermediate_batches",
+      "dataloader_cache",
+      "feature_cache",
+      "graph_cache",
+      "tensor_cache",
+      "temporary",
+      "resume"
+    ],
+    "debug_subdirectories": [
+      "checkpoints",
+      "configs",
+      "logs",
+      "validation_metrics",
+      "validation_predictions",
+      "runtime",
+      "resource_usage",
+      "temporary",
+      "resume"
+    ],
+    "evaluation_subdirectories": [
+      "metrics",
+      "predictions",
+      "plots",
+      "runtime",
+      "resource_usage",
+      "comparison_exports",
+      "metadata"
+    ],
+    "explainability_subdirectories": [
+      "explanations",
+      "visualizations",
+      "attention",
+      "embeddings",
+      "subgraphs",
+      "reports"
+    ]
+  },
+  "evaluation_contract": {
+    "selection_metrics": [
+      "selected_threshold",
+      "precision",
+      "recall",
+      "f1",
+      "f2",
+      "pr_auc",
+      "roc_auc",
+      "tn",
+      "fp",
+      "fn",
+      "tp",
+      "dataset_size",
+      "runtime_seconds",
+      "model",
+      "model_version",
+      "representation",
+      "training_ratio",
+      "run_id"
+    ],
+    "final_metrics": [
+      "accuracy",
+      "precision",
+      "recall",
+      "f1",
+      "f2",
+      "pr_auc",
+      "roc_auc",
+      "mcc",
+      "balanced_accuracy",
+      "specificity",
+      "fpr",
+      "fnr",
+      "npv",
+      "brier_score",
+      "ece",
+      "tn",
+      "fp",
+      "fn",
+      "tp",
+      "dataset_size",
+      "selected_threshold"
+    ],
+    "prediction_fields": [
+      "source_row_id",
+      "is_attributed",
+      "predicted_label",
+      "fraud_probability",
+      "threshold_used"
+    ]
+  },
+  "manifest_contract": {
+    "experiment_required_fields": [
+      "experiment_id",
+      "project_name",
+      "registry_version",
+      "schema_version",
+      "created_at_utc",
+      "ratio",
+      "representation",
+      "model",
+      "experiment_purpose",
+      "source_test_path",
+      "prepared_train_path",
+      "prepared_validation_path",
+      "output_root"
+    ],
+    "run_required_fields": [
+      "run_id",
+      "experiment_id",
+      "run_type",
+      "status",
+      "started_at_utc",
+      "completed_at_utc",
+      "registry_version",
+      "schema_version",
+      "ratio",
+      "representation",
+      "model",
+      "seed",
+      "configuration",
+      "inputs",
+      "outputs",
+      "software",
+      "hardware"
+    ]
+  }
+}

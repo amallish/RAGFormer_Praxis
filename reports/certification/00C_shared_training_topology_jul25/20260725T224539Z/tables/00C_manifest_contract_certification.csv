@@ -1,0 +1,13 @@
+check,pass
+click_node_key,True
+source_row_ordinal_excluded,True
+temporal_columns_match,True
+temporal_recalculation_not_performed,True
+bucket_start_prohibited,True
+graph_specific_sampling_prohibited,True
+representation_specific_topology_prohibited,True
+shared_across_tracks,True
+shared_training_topology_per_ratio,True
+shared_debug_validation_topology,True
+full_validation_shared,True
+full_test_shared,True

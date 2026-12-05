@@ -1,0 +1,14 @@
+artifact,path,exists,is_file,is_directory
+registered_train,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/train/train_registered.parquet,True,True,False
+membership_root,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships,True,False,True
+build_manifest,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/manifests/00B_entity_aware_sampling_manifest.json,True,True,False
+build_certification,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/manifests/00B_entity_aware_sampling_certification.json,True,True,False
+completion_marker,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/manifests/00B_ENTITY_AWARE_SAMPLING_COMPLETE.json,True,True,False
+checksum_index,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/checksums/00B_membership_checksum_index.csv,True,True,False
+cache_root,/content/drive/MyDrive/RAGFormer_Praxis/data/cache/entity_aware_sampling,True,False,True
+membership_3to1_debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/debug/3to1_debug_membership.parquet,True,True,False
+membership_3to1_final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/3to1/final_evaluation/3to1_final_evaluation_membership.parquet,True,True,False
+membership_10to1_debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/debug/10to1_debug_membership.parquet,True,True,False
+membership_10to1_final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/10to1/final_evaluation/10to1_final_evaluation_membership.parquet,True,True,False
+membership_30to1_debug,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/debug/30to1_debug_membership.parquet,True,True,False
+membership_30to1_final_evaluation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00B_entity_aware_sampling/memberships/30to1/final_evaluation/30to1_final_evaluation_membership.parquet,True,True,False

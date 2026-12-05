@@ -1,0 +1,4 @@
+split,source_column_count,registered_column_count,expected_registered_column_count,source_columns_preserved_in_order,added_columns,added_columns_exact_match,removed_columns,no_source_columns_removed,full_column_order_match
+train,13,16,16,True,"[""source_click_id"", ""source_row_ordinal"", ""source_split""]",True,[],True,True
+validation,13,16,16,True,"[""source_click_id"", ""source_row_ordinal"", ""source_split""]",True,[],True,True
+test,13,16,16,True,"[""source_click_id"", ""source_row_ordinal"", ""source_split""]",True,[],True,True

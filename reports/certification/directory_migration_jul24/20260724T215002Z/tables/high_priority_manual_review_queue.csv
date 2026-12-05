@@ -1,0 +1,211 @@
+current_relative_path,current_absolute_path,recursive_file_count,recursive_total_bytes,recursive_total_size,proposed_action,proposed_destination_root,rationale,requires_manual_approval,destructive_action_permitted
+data,/content/drive/MyDrive/RAGFormer_Praxis/data,19,2651733243,2.47 GB,review_required,,No safe automatic classification rule.,True,False
+data/datasets/00C_simple_features,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_simple_features,16,1726317219,1.61 GB,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/00C_simple_features/datasets,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_simple_features/datasets,3,1726199565,1.61 GB,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Source_Dataset_Splits,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits,3,925416024,882.55 MB,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+registry_backups,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups,48,1372912,1.31 MB,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_pre_refactor_20260724T193123Z,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_pre_refactor_20260724T193123Z,24,1283792,1.22 MB,review_required,,No safe automatic classification rule.,True,False
+data/datasets/00C_simple_features/logs,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_simple_features/logs,2,65757,64.22 KB,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+registry_backups/registry_before_v4_2_20260723T233806Z,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T233806Z,8,29708,29.01 KB,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T233809Z,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T233809Z,8,29706,29.01 KB,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T232335Z,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T232335Z,8,29706,29.01 KB,review_required,,No safe automatic classification rule.,True,False
+data/datasets/00C_simple_features/manifests,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_simple_features/manifests,3,24205,23.64 KB,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+registry/manifests,/content/drive/MyDrive/RAGFormer_Praxis/registry/manifests,3,24057,23.49 KB,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_pre_refactor_20260724T193123Z/manifests/source_datasets,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_pre_refactor_20260724T193123Z/manifests/source_datasets,3,24057,23.49 KB,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_pre_refactor_20260724T193123Z/manifests,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_pre_refactor_20260724T193123Z/manifests,3,24057,23.49 KB,review_required,,No safe automatic classification rule.,True,False
+registry/manifests/source_datasets,/content/drive/MyDrive/RAGFormer_Praxis/registry/manifests/source_datasets,3,24057,23.49 KB,review_required,,No safe automatic classification rule.,True,False
+reports,/content/drive/MyDrive/RAGFormer_Praxis/reports,15,22700,22.17 KB,review_required,,No safe automatic classification rule.,True,False
+data/datasets/00C_simple_features/validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_simple_features/validation,5,21880,21.37 KB,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/00C_simple_features/checksums,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_simple_features/checksums,2,4883,4.77 KB,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/00C_simple_features/_temporary,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00C_simple_features/_temporary,0,0,0.00 B,migrate_to_temporary,data/temporary,Path appears ephemeral or session-specific.,True,False
+registry_backups/registry_before_v4_2_20260723T232335Z/schemas,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T232335Z/schemas,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T232335Z/migrations,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T232335Z/migrations,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T232335Z/versions,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T232335Z/versions,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T233806Z/schemas,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T233806Z/schemas,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T233806Z/manifests,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T233806Z/manifests,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T233806Z/versions,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T233806Z/versions,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_before_v4_2_20260723T233806Z/migrations,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T233806Z/migrations,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_pre_refactor_20260724T193123Z/versions,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_pre_refactor_20260724T193123Z/versions,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_pre_refactor_20260724T193123Z/migrations,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_pre_refactor_20260724T193123Z/migrations,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+data/datasets/Graph,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+registry_backups/registry_before_v4_2_20260723T232335Z/manifests,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_before_v4_2_20260723T232335Z/manifests,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_pre_refactor_20260724T193123Z/schemas,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_pre_refactor_20260724T193123Z/schemas,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+figures,/content/drive/MyDrive/RAGFormer_Praxis/figures,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+logs,/content/drive/MyDrive/RAGFormer_Praxis/logs,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/MLP/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/MLP/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/ML/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/ML/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/RAGFormer_Contrastive/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/RAGFormer_Contrastive/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/MLP/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/MLP/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/HGAT/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/HGAT/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/ML,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/ML,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer_Contrastive/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer_Contrastive/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/10to1/RAGFormer/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/10to1/RAGFormer/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+data/prepared_model_inputs/3to1,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/3to1,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/3to1/manifests,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/3to1/manifests,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/3to1/simple,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/3to1/simple,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/3to1/engineered,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/3to1/engineered,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/3to1/embeddings,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/3to1/embeddings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/3to1/graph,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/3to1/graph,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/10to1,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/10to1,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/10to1/manifests,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/10to1/manifests,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+cache/3to1/HGAT/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+data/prepared_model_inputs/10to1/engineered,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/10to1/engineered,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/10to1/embeddings,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/10to1/embeddings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/10to1/graph,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/10to1/graph,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/30to1,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/30to1,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/30to1/manifests,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/30to1/manifests,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/30to1/simple,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/30to1/simple,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/30to1/engineered,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/30to1/engineered,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/30to1/embeddings,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/30to1/embeddings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/30to1/graph,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/30to1/graph,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs/10to1/simple,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs/10to1/simple,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+registry/versions,/content/drive/MyDrive/RAGFormer_Praxis/registry/versions,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry_backups/registry_pre_refactor_20260724T193123Z/manifests/simple_features,/content/drive/MyDrive/RAGFormer_Praxis/registry_backups/registry_pre_refactor_20260724T193123Z/manifests/simple_features,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry/migrations,/content/drive/MyDrive/RAGFormer_Praxis/registry/migrations,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry/schemas,/content/drive/MyDrive/RAGFormer_Praxis/registry/schemas,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+registry/manifests/simple_features,/content/drive/MyDrive/RAGFormer_Praxis/registry/manifests/simple_features,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+data/datasets/Simple_Features,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Simple_Features,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Engineered_Features,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Engineered_Features,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Unsupervised_Entity_Embeddings,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Unsupervised_Entity_Embeddings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Unsupervised_Entity_Embeddings/entity_embeddings,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Unsupervised_Entity_Embeddings/entity_embeddings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/prepared_model_inputs,/content/drive/MyDrive/RAGFormer_Praxis/data/prepared_model_inputs,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Unsupervised_Entity_Embeddings/mappings,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Unsupervised_Entity_Embeddings/mappings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Graph/topology,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph/topology,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Graph/node_features,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph/node_features,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Graph/node_features/simple,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph/node_features/simple,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Graph/node_features/engineered,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph/node_features/engineered,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Graph/node_features/embeddings,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph/node_features/embeddings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Graph/masks,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph/masks,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Graph/metadata,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Graph/metadata,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+data/datasets/Unsupervised_Entity_Embeddings/click_embeddings,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Unsupervised_Entity_Embeddings/click_embeddings,0,0,0.00 B,review_required,,"Potential reusable dataset; requires schema, identifier, and freeze validation.",True,False
+cache/3to1/ML/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/ML/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/ML/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/ML/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache,/content/drive/MyDrive/RAGFormer_Praxis/cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/HGAT,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/HGAT/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/HGAT/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/HGAT/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/HGAT/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/HGAT/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/HGAT/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/HGAT/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/MLP/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/MLP/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/shared,/content/drive/MyDrive/RAGFormer_Praxis/cache/shared,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/shared/dataframe_chunks,/content/drive/MyDrive/RAGFormer_Praxis/cache/shared/dataframe_chunks,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/shared/sampled_indices,/content/drive/MyDrive/RAGFormer_Praxis/cache/shared/sampled_indices,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/shared/sampled_manifests,/content/drive/MyDrive/RAGFormer_Praxis/cache/shared/sampled_manifests,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/shared/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/shared/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/embeddings,/content/drive/MyDrive/RAGFormer_Praxis/cache/embeddings,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/embeddings/lookup_tables,/content/drive/MyDrive/RAGFormer_Praxis/cache/embeddings/lookup_tables,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/embeddings/merged_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/embeddings/merged_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/embeddings/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/embeddings/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/ML/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/graph/edge_indices,/content/drive/MyDrive/RAGFormer_Praxis/cache/graph/edge_indices,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/graph/node_tensors,/content/drive/MyDrive/RAGFormer_Praxis/cache/graph/node_tensors,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/graph/pyg_objects,/content/drive/MyDrive/RAGFormer_Praxis/cache/graph/pyg_objects,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/graph/neighbor_sampling,/content/drive/MyDrive/RAGFormer_Praxis/cache/graph/neighbor_sampling,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/graph/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/graph/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/ML,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/ML/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/3to1/ML/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/3to1/ML/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/graph,/content/drive/MyDrive/RAGFormer_Praxis/cache/graph,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+model_outputs,/content/drive/MyDrive/RAGFormer_Praxis/model_outputs,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/HGAT/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/HGAT/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer/resume,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer/resume,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive/intermediate_batches,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive/intermediate_batches,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive/dataloader_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive/dataloader_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive/feature_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive/feature_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive/graph_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive/graph_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer_Contrastive/temporary,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer_Contrastive/temporary,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False
+cache/30to1/RAGFormer/tensor_cache,/content/drive/MyDrive/RAGFormer_Praxis/cache/30to1/RAGFormer/tensor_cache,0,0,0.00 B,review_required,,No safe automatic classification rule.,True,False

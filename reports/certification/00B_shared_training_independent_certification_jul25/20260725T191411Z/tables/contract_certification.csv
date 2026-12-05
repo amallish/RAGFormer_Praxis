@@ -1,0 +1,8 @@
+check,pass
+shared_training_contract_implemented,True
+training_memberships_not_resampled,True
+debug_validation_created_once,True
+build_certification_passed,True
+three_shared_training_populations,True
+debug_validation_shared,True
+checksum_index_nonempty,True

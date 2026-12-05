@@ -1,0 +1,55 @@
+Model,Representation,Ratio,Test PR-AUC,Test F2,Test F1,Weighted F1,F1 Class 0,F1 Class 1,Accuracy,ROC-AUC,Precision,Recall,Specificity
+CatBoost,Simple Features,3:1,0.536,0.574,0.524,0.997,0.999,0.524,0.997,0.967,0.457,0.614,0.998
+CatBoost,Simple Features,10:1,0.546,0.58,0.517,0.997,0.999,0.517,0.997,0.965,0.438,0.631,0.998
+CatBoost,Simple Features,30:1,0.551,0.58,0.522,0.997,0.999,0.522,0.997,0.96,0.449,0.626,0.998
+CatBoost,Engineered Features,3:1,0.561,0.583,0.551,0.998,0.999,0.551,0.997,0.971,0.504,0.607,0.998
+CatBoost,Engineered Features,10:1,0.585,0.587,0.556,0.998,0.999,0.556,0.998,0.969,0.51,0.61,0.999
+CatBoost,Engineered Features,30:1,0.59,0.592,0.549,0.998,0.999,0.549,0.997,0.967,0.491,0.623,0.998
+CatBoost,Unsupervised Entity Embeddings,3:1,0.493,0.56,0.477,0.997,0.998,0.477,0.996,0.965,0.382,0.634,0.997
+CatBoost,Unsupervised Entity Embeddings,10:1,0.51,0.567,0.492,0.997,0.998,0.492,0.997,0.964,0.404,0.63,0.998
+CatBoost,Unsupervised Entity Embeddings,30:1,0.512,0.562,0.5,0.997,0.998,0.5,0.997,0.962,0.423,0.612,0.998
+DecisionTree,Simple Features,3:1,0.219,0.503,0.39,0.996,0.998,0.39,0.995,0.954,0.285,0.622,0.996
+DecisionTree,Simple Features,10:1,0.294,0.484,0.416,0.997,0.998,0.416,0.996,0.955,0.338,0.543,0.997
+DecisionTree,Simple Features,30:1,0.396,0.543,0.455,0.997,0.998,0.455,0.996,0.953,0.358,0.624,0.997
+DecisionTree,Engineered Features,3:1,0.189,0.497,0.357,0.995,0.997,0.357,0.994,0.958,0.244,0.671,0.995
+DecisionTree,Engineered Features,10:1,0.331,0.534,0.454,0.997,0.998,0.454,0.996,0.957,0.364,0.604,0.997
+DecisionTree,Engineered Features,30:1,0.445,0.548,0.51,0.997,0.999,0.51,0.997,0.954,0.456,0.578,0.998
+DecisionTree,Unsupervised Entity Embeddings,3:1,0.185,0.508,0.372,0.996,0.997,0.372,0.994,0.952,0.258,0.672,0.995
+DecisionTree,Unsupervised Entity Embeddings,10:1,0.269,0.533,0.409,0.996,0.998,0.409,0.995,0.951,0.295,0.668,0.996
+DecisionTree,Unsupervised Entity Embeddings,30:1,0.357,0.552,0.437,0.996,0.998,0.437,0.996,0.948,0.324,0.67,0.996
+LightGBM,Simple Features,3:1,0.512,0.555,0.494,0.997,0.998,0.494,0.997,0.965,0.418,0.605,0.998
+LightGBM,Simple Features,10:1,0.526,0.56,0.502,0.997,0.998,0.502,0.997,0.966,0.428,0.607,0.998
+LightGBM,Simple Features,30:1,0.534,0.566,0.502,0.997,0.998,0.502,0.997,0.966,0.422,0.619,0.998
+LightGBM,Engineered Features,3:1,0.559,0.571,0.542,0.998,0.999,0.542,0.997,0.969,0.5,0.592,0.999
+LightGBM,Engineered Features,10:1,0.577,0.573,0.565,0.998,0.999,0.565,0.998,0.969,0.553,0.578,0.999
+LightGBM,Engineered Features,30:1,0.585,0.582,0.566,0.998,0.999,0.566,0.998,0.969,0.54,0.594,0.999
+LightGBM,Unsupervised Entity Embeddings,3:1,0.479,0.561,0.478,0.997,0.998,0.478,0.996,0.965,0.383,0.635,0.997
+LightGBM,Unsupervised Entity Embeddings,10:1,0.503,0.565,0.482,0.997,0.998,0.482,0.997,0.964,0.387,0.638,0.997
+LightGBM,Unsupervised Entity Embeddings,30:1,0.491,0.565,0.481,0.997,0.998,0.481,0.997,0.962,0.385,0.64,0.997
+LogisticRegression,Simple Features,3:1,0.03,0.126,0.067,0.986,0.989,0.067,0.978,0.832,0.037,0.313,0.98
+LogisticRegression,Simple Features,10:1,0.037,0.1,0.096,0.995,0.998,0.096,0.995,0.817,0.089,0.104,0.997
+LogisticRegression,Simple Features,30:1,0.041,0.096,0.089,0.995,0.997,0.089,0.995,0.808,0.08,0.1,0.997
+LogisticRegression,Engineered Features,3:1,0.039,0.13,0.066,0.985,0.987,0.066,0.974,0.841,0.036,0.359,0.976
+LogisticRegression,Engineered Features,10:1,0.044,0.127,0.107,0.995,0.997,0.107,0.994,0.831,0.084,0.146,0.996
+LogisticRegression,Engineered Features,30:1,0.045,0.122,0.099,0.994,0.997,0.099,0.993,0.825,0.075,0.145,0.996
+LogisticRegression,Unsupervised Entity Embeddings,3:1,0.256,0.51,0.375,0.996,0.997,0.375,0.994,0.955,0.26,0.673,0.995
+LogisticRegression,Unsupervised Entity Embeddings,10:1,0.301,0.521,0.398,0.996,0.997,0.398,0.995,0.953,0.286,0.655,0.996
+LogisticRegression,Unsupervised Entity Embeddings,30:1,0.337,0.528,0.416,0.996,0.998,0.416,0.995,0.951,0.307,0.644,0.996
+RandomForest,Simple Features,3:1,0.402,0.523,0.402,0.996,0.998,0.402,0.995,0.961,0.29,0.655,0.996
+RandomForest,Simple Features,10:1,0.452,0.543,0.472,0.997,0.998,0.472,0.997,0.96,0.387,0.604,0.998
+RandomForest,Simple Features,30:1,0.486,0.553,0.489,0.997,0.998,0.489,0.997,0.959,0.411,0.605,0.998
+RandomForest,Engineered Features,3:1,0.469,0.54,0.435,0.996,0.998,0.435,0.996,0.963,0.328,0.643,0.997
+RandomForest,Engineered Features,10:1,0.502,0.553,0.483,0.997,0.998,0.483,0.997,0.962,0.399,0.612,0.998
+RandomForest,Engineered Features,30:1,0.534,0.565,0.536,0.998,0.999,0.536,0.997,0.962,0.495,0.585,0.998
+RandomForest,Unsupervised Entity Embeddings,3:1,0.51,0.568,0.474,0.997,0.998,0.474,0.996,0.961,0.371,0.656,0.997
+RandomForest,Unsupervised Entity Embeddings,10:1,0.529,0.572,0.486,0.997,0.998,0.486,0.997,0.96,0.389,0.648,0.997
+RandomForest,Unsupervised Entity Embeddings,30:1,0.533,0.573,0.476,0.997,0.998,0.476,0.996,0.959,0.372,0.662,0.997
+XGBoost,Simple Features,3:1,0.515,0.549,0.508,0.997,0.999,0.508,0.997,0.965,0.452,0.58,0.998
+XGBoost,Simple Features,10:1,0.527,0.563,0.506,0.997,0.998,0.506,0.997,0.966,0.433,0.609,0.998
+XGBoost,Simple Features,30:1,0.534,0.567,0.502,0.997,0.998,0.502,0.997,0.965,0.422,0.62,0.998
+XGBoost,Engineered Features,3:1,0.563,0.566,0.553,0.998,0.999,0.553,0.998,0.969,0.533,0.575,0.999
+XGBoost,Engineered Features,10:1,0.578,0.578,0.562,0.998,0.999,0.562,0.998,0.97,0.536,0.59,0.999
+XGBoost,Engineered Features,30:1,0.586,0.586,0.56,0.998,0.999,0.56,0.998,0.97,0.52,0.606,0.999
+XGBoost,Unsupervised Entity Embeddings,3:1,0.487,0.565,0.478,0.997,0.998,0.478,0.996,0.964,0.38,0.643,0.997
+XGBoost,Unsupervised Entity Embeddings,10:1,0.51,0.568,0.496,0.997,0.998,0.496,0.997,0.964,0.409,0.63,0.998
+XGBoost,Unsupervised Entity Embeddings,30:1,0.505,0.571,0.494,0.997,0.998,0.494,0.997,0.962,0.404,0.636,0.998

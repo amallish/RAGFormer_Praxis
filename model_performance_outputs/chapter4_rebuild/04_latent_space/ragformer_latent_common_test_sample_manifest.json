@@ -1,0 +1,32 @@
+{
+  "all_four_prediction_artifacts_verified": true,
+  "analysis_role": "post_evaluation_representation_diagnostic",
+  "expected_full_test_rows": 53016937,
+  "fixed_sample_path": "/content/drive/MyDrive/RAGFormer_Praxis/model_performance_outputs/chapter4_rebuild/04_latent_space/ragformer_latent_common_test_sample.csv",
+  "negative_rows": 10000,
+  "performance_estimation": false,
+  "positive_rows": 10000,
+  "prediction_paths": {
+    "bcl_10to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/10to1/05B_final_ragformer_contrastive/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_10to1_e492e3230d91_v6_resumable/final_test_evaluation/test_predictions.parquet",
+    "bcl_3to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/3to1/05B_final_ragformer_contrastive/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_3to1_33c99d899222_v6_resumable/final_test_evaluation/test_predictions.parquet",
+    "original_10to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/10to1/05A_final_ragformer_benchmarks/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_10to1_991ea3dddcaf_v4/final_test_evaluation/test_predictions.parquet",
+    "original_3to1": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/3to1/05A_final_ragformer_benchmarks/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_3to1_09f77f0afd17_v4/final_test_evaluation/test_predictions.parquet"
+  },
+  "ratios": [
+    "3to1",
+    "10to1"
+  ],
+  "reference_prediction": "/content/drive/MyDrive/RAGFormer_Praxis/model_outputs/unsupervised_entity_embeddings/3to1/05A_final_ragformer_benchmarks/final_evaluation/FULL/predictions/official_unsupervised_entity_embeddings_3to1_09f77f0afd17_v4/final_test_evaluation/test_predictions.parquet",
+  "representation": "unsupervised_entity_embeddings",
+  "sample_fingerprint": "c59fac5575c13ef2777a8542618e41cdd0e5eea41054b89fef2eaad54d82db90",
+  "sample_per_class": 10000,
+  "sample_rows": 20000,
+  "selection_method": "deterministic_class_stratified_source_click_id_hash",
+  "selection_seed": 20261001,
+  "status": "COMMON_LATENT_TEST_SAMPLE_CERTIFIED",
+  "variants": [
+    "original",
+    "bcl"
+  ],
+  "verification_path": "/content/drive/MyDrive/RAGFormer_Praxis/model_performance_outputs/chapter4_rebuild/04_latent_space/ragformer_latent_prediction_artifact_verification.csv"
+}

@@ -1,0 +1,13 @@
+artifact,path,exists,is_file,is_directory
+source_train,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/train_full.parquet,True,True,False
+source_validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/validation_full.parquet,True,True,False
+source_test,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/test_full.parquet,True,True,False
+registered_train,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/train/train_registered.parquet,True,True,False
+registered_validation,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/validation/validation_registered.parquet,True,True,False
+registered_test,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/test/test_registered.parquet,True,True,False
+build_manifest,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/manifests/00A_source_registration_manifest.json,True,True,False
+build_certification,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/manifests/00A_source_registration_certification.json,True,True,False
+completion_marker,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/manifests/00A_SOURCE_REGISTRATION_COMPLETE.json,True,True,False
+checksum_index,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration/checksums/00A_checksum_index.csv,True,True,False
+registered_root,/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/00A_source_registration,True,False,True
+cache_root,/content/drive/MyDrive/RAGFormer_Praxis/data/cache/source_registration,True,False,True

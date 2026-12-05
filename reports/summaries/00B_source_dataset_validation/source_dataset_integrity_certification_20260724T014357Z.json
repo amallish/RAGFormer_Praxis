@@ -1,0 +1,21 @@
+{
+  "project_name": "RAGFormer_Praxis",
+  "registry_version": "4.2.0",
+  "registry_schema_version": "1.0.0",
+  "executed_at_utc": "2026-07-24T03:23:47.620796+00:00",
+  "status": "WARNING",
+  "critical_failure_count": 0,
+  "warning_count": 3,
+  "critical_failures": [],
+  "warnings": [
+    "train: exact duplicate rows detected",
+    "validation: exact duplicate rows detected",
+    "test: exact duplicate rows detected"
+  ],
+  "split_overlap_valid": true,
+  "source_files": {
+    "train": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/train_full.parquet",
+    "validation": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/validation_full.parquet",
+    "test": "/content/drive/MyDrive/RAGFormer_Praxis/data/datasets/Source_Dataset_Splits/test_full.parquet"
+  }
+}
